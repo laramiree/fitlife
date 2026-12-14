@@ -1,189 +1,173 @@
-import { useState } from "react";
-import { Link, NavLink, useLocation } from "react-router-dom";
-import Icon from "../ui/Icon";
+import { useEffect, useRef, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+import Icon from '../ui/Icon'
+import Brand from './Brand'
+import { navGroups, paths } from './navigation'
 
-type NavItem = {
-  label: string;
-  to?: string;
-  icon: string;
-};
+const idle = 'px-3 text-[#cbd5e1] hover:text-white hover:bg-white/5'
+const active = 'px-4 bg-[#10b981] text-white shadow-sm'
+const explore =
+  'items-center justify-center bg-[#10b981] hover:bg-[#059669] text-white font-semibold text-sm px-5 py-2.5 rounded-full transition shadow-sm'
+const panel = 'bg-[#0F172A]/95 backdrop-blur-xl border border-white/10 rounded-2xl p-2 shadow-2xl'
 
-type NavGroup = {
-  label: string;
-  items: NavItem[];
-};
-
-/** Same information architecture as the Stitch header, only the three
- *  implemented pages actually navigate — the rest keep the design's placeholders. */
-const navGroups: NavGroup[] = [
-  {
-    label: "Food & Nutrition",
-    items: [
-      { label: "Healthy Food", icon: "restaurant" },
-      { label: "Healthy Recipes", icon: "menu_book" },
-      { label: "Weekly Meal Planner", to: "/meal-planner", icon: "calendar_month" },
-      { label: "Nutrition Guide", to: "/nutrition-guide", icon: "vital_signs" },
-      { label: "Healthy Drinks", to: "/healthy-drinks", icon: "local_cafe" },
-    ],
-  },
-  {
-    label: "Fitness",
-    items: [
-      { label: "Fitness & Exercises", icon: "fitness_center" },
-      { label: "Workout Plans", icon: "sports_gymnastics" },
-    ],
-  },
-  {
-    label: "Lifestyle",
-    items: [
-      { label: "Daily Activity Tracker", icon: "directions_run" },
-      { label: "Healthy Lifestyle Tips", icon: "eco" },
-    ],
-  },
-  {
-    label: "About & Support",
-    items: [
-      { label: "About Us", icon: "info" },
-      { label: "Contact Us", icon: "mail" },
-      { label: "FAQ", icon: "help" },
-    ],
-  },
-];
-
-function Navbar() {
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const { pathname } = useLocation();
-
-  const isGroupActive = (group: NavGroup) =>
-    group.items.some((item) => item.to && pathname.startsWith(item.to));
-
+export default function Navbar() {
+  const { pathname } = useLocation()
+  function currentGroup(group: (typeof navGroups)[number]) {
+    return group.items.some((item) => pathname === item.to || pathname.startsWith(item.to + '/'))
+  }
+  const [open, setOpen] = useState('')
+  const [mobile, setMobile] = useState(false)
+  const header = useRef<HTMLElement>(null)
+  function close() {
+    setOpen('')
+    setMobile(false)
+  }
+  useEffect(() => {
+    function outside(e: PointerEvent) {
+      if (e.target instanceof Node && !header.current?.contains(e.target)) close()
+    }
+    function escape(e: KeyboardEvent) {
+      if (e.key === 'Escape') close()
+    }
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('keydown', escape)
+    return () => {
+      document.removeEventListener('pointerdown', outside)
+      document.removeEventListener('keydown', escape)
+    }
+  }, [])
+  function links(group: (typeof navGroups)[number]) {
+    return group.items.map((item) => (
+      <NavLink
+        key={item.to}
+        to={item.to}
+        end
+        onClick={close}
+        className={({ isActive }) =>
+          'px-3 py-2 text-sm rounded-xl transition-colors ' +
+          (isActive
+            ? 'text-[#34d399] font-semibold bg-[#10b981]/20'
+            : 'text-[#cbd5e1] hover:text-white hover:bg-white/10')
+        }
+      >
+        {item.label}
+      </NavLink>
+    ))
+  }
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-inverse-surface border-b border-secondary/20">
-      <div className="h-20 w-full max-w-[1280px] mx-auto px-gutter-lg flex items-center justify-between gap-gutter">
-        <Link to="/meal-planner" className="flex items-center gap-space-xs shrink-0">
-          <Icon name="bolt" className="text-primary-container text-headline-md" />
-          <span className="text-headline-md font-bold tracking-tight text-on-primary">
-            Fit<span className="text-primary-container">Life</span>
-          </span>
-        </Link>
-
-        <nav className="hidden xl:flex items-center gap-1">
+    <header
+      ref={header}
+      className="fixed top-0 left-0 right-0 z-50 bg-[#0F172A] border-b border-white/10 shadow-md backdrop-blur-md"
+    >
+      <div className="h-20 max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between gap-4">
+        <Brand onClick={close} />
+        <nav aria-label="Main" className="hidden lg:flex items-center gap-1 xl:gap-2">
           <NavLink
-            to="/meal-planner"
-            className="px-3 py-2 text-label-lg text-slate-300 hover:text-white transition-colors"
+            end
+            to={paths.home}
+            onClick={close}
+            className={({ isActive }) =>
+              'py-1.5 text-sm font-medium transition-colors rounded-full ' + (isActive ? active : idle)
+            }
           >
             Home
           </NavLink>
-
-          {navGroups.map((group) => (
-            <div key={group.label} className="relative group">
-              <button
-                type="button"
-                className={`px-4 py-2 text-label-lg rounded-full flex items-center gap-1.5 transition-colors ${
-                  isGroupActive(group)
-                    ? "bg-primary-container text-white shadow-sm"
-                    : "text-slate-300 hover:text-white"
-                }`}
+          {navGroups.map((group, index) => {
+            const expanded = open === group.label
+            const current = currentGroup(group)
+            return (
+              <div
+                key={group.label}
+                className="relative"
+                onPointerEnter={(e) => {
+                  if (e.pointerType === 'mouse') setOpen(group.label)
+                }}
+                onPointerLeave={(e) => {
+                  if (e.pointerType === 'mouse') setOpen('')
+                }}
+                onBlur={(e) => {
+                  if (!e.currentTarget.contains(e.relatedTarget)) setOpen('')
+                }}
               >
-                {group.label}
-                <Icon name="expand_more" className="text-[16px]" />
-              </button>
-
-              <div className="absolute left-0 top-full pt-2 hidden group-hover:block z-50 min-w-[220px]">
-                <div className="bg-slate-900 border border-slate-800 rounded-lg shadow-float p-1 flex flex-col gap-1">
-                  {group.items.map((item) =>
-                    item.to ? (
-                      <NavLink
-                        key={item.label}
-                        to={item.to}
-                        className={({ isActive }) =>
-                          `px-3 py-2 rounded text-label-md flex items-center gap-2 transition-colors ${
-                            isActive
-                              ? "bg-emerald-500/20 text-white font-semibold"
-                              : "text-slate-300 hover:text-white hover:bg-slate-800"
-                          }`
-                        }
-                      >
-                        <Icon name={item.icon} className="text-[16px] text-emerald-500" />
-                        {item.label}
-                      </NavLink>
-                    ) : (
-                      <span
-                        key={item.label}
-                        className="px-3 py-2 rounded text-label-md text-slate-300 flex items-center gap-2"
-                      >
-                        <Icon name={item.icon} className="text-[16px] text-emerald-500" />
-                        {item.label}
-                      </span>
-                    )
-                  )}
+                <button
+                  type="button"
+                  aria-expanded={expanded}
+                  aria-controls={'nav-' + index}
+                  onClick={(e) => {
+                    if (!expanded || e.detail === 0 || !window.matchMedia('(hover: hover)').matches)
+                      setOpen(expanded ? '' : group.label)
+                  }}
+                  className={
+                    'flex items-center gap-1.5 py-1.5 font-medium text-sm rounded-full transition-colors ' +
+                    (current ? active : idle)
+                  }
+                >
+                  {group.label}
+                  <Icon
+                    name="expand_more"
+                    className={
+                      'text-[16px]! transition-transform duration-200 ' + (expanded ? 'rotate-180' : '')
+                    }
+                  />
+                </button>
+                <div
+                  id={'nav-' + index}
+                  className={
+                    'absolute top-full pt-2 z-50 transition-opacity duration-200 ' +
+                    group.menu +
+                    (expanded ? ' visible opacity-100' : ' invisible opacity-0')
+                  }
+                >
+                  <div className={panel + ' flex flex-col gap-1'}>{links(group)}</div>
                 </div>
               </div>
-            </div>
-          ))}
+            )
+          })}
         </nav>
-
-        <div className="hidden xl:flex items-center gap-space-md shrink-0">
+        <div className="flex items-center gap-3">
+          <Link to={paths.fitness} onClick={close} className={'hidden sm:inline-flex ' + explore}>
+            Explore Fitness
+          </Link>
           <button
-            type="button"
-            className="bg-primary-container text-on-primary text-label-lg rounded-full px-gutter py-space-sm hover:brightness-110 active:scale-95 transition-all shadow-sm"
+            aria-label="Toggle navigation"
+            aria-expanded={mobile}
+            aria-controls="mobile-nav"
+            className="lg:hidden size-9 rounded-xl bg-white/5 hover:bg-white/10 text-white flex items-center justify-center transition-colors"
+            onClick={() => setMobile(!mobile)}
           >
-            Get Started
+            <Icon name={mobile ? 'close' : 'menu'} className="text-xl!" />
           </button>
-          <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center relative">
-            <Icon name="person" className="text-on-primary text-[18px]" />
-            <span className="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-primary-container border-2 border-inverse-surface" />
-          </div>
         </div>
-
-        <button
-          type="button"
-          onClick={() => setMobileOpen((open) => !open)}
-          aria-label="Toggle navigation"
-          className="xl:hidden text-on-primary p-2"
-        >
-          <Icon name={mobileOpen ? "close" : "menu"} className="text-[26px]" />
-        </button>
       </div>
-
-      {mobileOpen && (
-        <div className="xl:hidden bg-inverse-surface border-t border-secondary/20 px-gutter py-space-md flex flex-col gap-space-md max-h-[70vh] overflow-y-auto">
-          {navGroups.map((group) => (
-            <div key={group.label} className="flex flex-col gap-space-xs">
-              <span className="text-label-md uppercase tracking-wider text-slate-400">
-                {group.label}
-              </span>
-              {group.items.map((item) =>
-                item.to ? (
-                  <NavLink
-                    key={item.label}
-                    to={item.to}
-                    onClick={() => setMobileOpen(false)}
-                    className={({ isActive }) =>
-                      `flex items-center gap-2 text-label-lg ${
-                        isActive ? "text-primary-container font-semibold" : "text-slate-300"
-                      }`
-                    }
-                  >
-                    <Icon name={item.icon} className="text-[16px]" />
-                    {item.label}
-                  </NavLink>
-                ) : (
-                  <span
-                    key={item.label}
-                    className="flex items-center gap-2 text-label-lg text-slate-300"
-                  >
-                    <Icon name={item.icon} className="text-[16px]" />
-                    {item.label}
-                  </span>
-                )
-              )}
-            </div>
-          ))}
-        </div>
-      )}
+      <nav
+        id="mobile-nav"
+        aria-label="Mobile"
+        hidden={!mobile}
+        className={
+          'lg:hidden absolute inset-x-4 top-full mt-2 max-h-[calc(100dvh-104px)] overflow-y-auto text-white ' +
+          panel
+        }
+      >
+        <Link to={paths.home} onClick={close} className="block px-3 py-2 text-sm font-medium">
+          Home
+        </Link>
+        {navGroups.map((group) => (
+          <div className="flex flex-col gap-1" key={group.label}>
+            <h2
+              className={
+                'px-3 pt-3 pb-1 text-sm font-semibold ' +
+                (currentGroup(group) ? 'text-[#34d399]' : 'text-white')
+              }
+            >
+              {group.label}
+            </h2>
+            {links(group)}
+          </div>
+        ))}
+        <Link to={paths.fitness} onClick={close} className={'flex sm:hidden mt-2 ' + explore}>
+          Explore Fitness
+        </Link>
+      </nav>
     </header>
-  );
+  )
 }
-
-export default Navbar;
