@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import useWorkouts from '../hooks/useWorkouts'
 import WorkoutSession from '../components/details/WorkoutSession'
@@ -10,25 +10,21 @@ export default function WorkoutDetails() {
   const { workouts, loading, error } = useWorkouts()
   const [bookmarks, setBookmarks] = useState<string[]>([])
 
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [id])
-
   const workout = workouts.find((item) => item.id === id)
   if (loading)
     return (
-      <main className="fitness p-8" role="status">
+      <div className="fitness p-8" role="status">
         Loading workout…
-      </main>
+      </div>
     )
   if (error || !workout)
     return (
-      <main className="fitness p-8">
+      <div className="fitness p-8">
         <p role="alert">{error ? 'Could not load workouts.' : 'Workout not found.'}</p>
         <Link className="text-primary" to="/fitness">
           Back to Fitness & Exercises
         </Link>
-      </main>
+      </div>
     )
 
   const saved = bookmarks.includes(workout.id)
@@ -41,7 +37,7 @@ export default function WorkoutDetails() {
   }
 
   return (
-    <main className="fitness w-full bg-surface text-on-surface antialiased min-h-screen">
+    <div className="fitness w-full bg-surface text-on-surface antialiased min-h-screen">
       <div className="flex flex-col w-full">
         <div
           key={workout.id}
@@ -55,6 +51,6 @@ export default function WorkoutDetails() {
           <WorkoutRecommendations recommendations={recommendations} />
         </div>
       </div>
-    </main>
+    </div>
   )
 }

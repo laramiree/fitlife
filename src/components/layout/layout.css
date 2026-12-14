@@ -1,0 +1,57 @@
+#root:has(.fitness) {
+  border-inline: 0;
+}
+
+main:has(> .fitness) {
+  box-sizing: border-box;
+  border-inline: 1px solid var(--border);
+}
+
+#root:has(.fitness) > div > :is(header, footer) {
+  color: var(--color-on-surface);
+  font: 1rem/1.5 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  text-align: start;
+  letter-spacing: normal;
+  color-scheme: light;
+}
+
+#root:has(.fitness) > div > :is(header, footer),
+#root:has(.fitness) > div > :is(header, footer) * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+
+#root:has(.fitness) > div > :is(header, footer) :is(h2, button, a) {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  text-decoration: inherit;
+  background: transparent;
+}
+
+#root:has(.fitness) > div > :is(header, footer) .material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+#root:has(.fitness) footer :has(> [role="status"]) {
+  position: relative;
+}
+
+#root:has(.fitness) footer [role="status"] {
+  position: absolute;
+  top: 100%;
+  max-height: 2.5rem;
+  overflow-y: auto;
+}
+
+@media print {
+  #root:has(.fitness) > div > :is(header, footer) {
+    display: none;
+  }
+  main:has(> .fitness) {
+    padding-top: 0 !important;
+  }
+}

@@ -53,7 +53,7 @@ export default function WorkoutPlans() {
   }
 
   return (
-    <main className="fitness w-full bg-surface text-on-surface antialiased min-h-screen">
+    <div className="fitness w-full bg-surface text-on-surface antialiased min-h-screen">
       <div className="flex flex-col w-full">
         <PlanHeader level={level} onSelect={selectLevel} />
         <div className="w-full max-w-[1280px] mx-auto px-gutter-sm sm:px-gutter-lg pb-16">
@@ -77,6 +77,6 @@ export default function WorkoutPlans() {
           onClose={() => setSelection(null)}
         />
       )}
-    </main>
+    </div>
   )
 }

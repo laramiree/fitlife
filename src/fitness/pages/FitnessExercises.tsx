@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import useWorkouts from '../hooks/useWorkouts'
 import FitnessHero from '../components/exercises/FitnessHero'
 import HealthPillars from '../components/exercises/HealthPillars'
@@ -13,16 +13,12 @@ export default function FitnessExercises() {
   const [assessing, setAssessing] = useState(false)
   const featured = workouts.find((workout) => workout.featured)
 
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [])
-
   function closeAssessment() {
     setAssessing(false)
   }
 
   return (
-    <main className="fitness w-full bg-surface text-on-surface antialiased min-h-screen">
+    <div className="fitness w-full bg-surface text-on-surface antialiased min-h-screen">
       <div className="flex flex-col w-full">
         <FitnessHero onAssess={() => setAssessing(true)} />
         <HealthPillars />
@@ -36,6 +32,6 @@ export default function FitnessExercises() {
           <Assessment onClose={closeAssessment} />
         </FitnessDialog>
       )}
-    </main>
+    </div>
   )
 }
