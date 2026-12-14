@@ -1,5 +1,7 @@
-import HealthyFood from "./Healthyfood";
+
+import HealthyRecieps from "./HealthyRecipes";
 import './App.css'
 export default function App(){
-  return <HealthyFood />
-}
+  return (
+  <HealthyRecieps/>)
+} 

@@ -1,11 +1,11 @@
-import FoodHeader from "./components/FoodHeader";
-import Fats from "./components/Fats";
-import Grains from "./components/grains";
-import PlateBalance from "./components/PlateBalance";
-import Vegetables from "./components/Vegatebles";
-import Fruits from "./components/Fruits";
+import FoodHeader from "./components/healthy-food/FoodHeader";
+import Fats from "./components/healthy-food/Fats";
+import Grains from "./components/healthy-food/grains";
+import PlateBalance from "./components/healthy-food/PlateBalance";
+import Vegetables from "./components/healthy-food/Vegatebles";
+import Fruits from "./components/healthy-food/Fruits";
 import { useState } from "react";
-import Proteins from "./components/proteins";
+import Proteins from "./components/healthy-food/proteins";
 function HealthyFood(){
  const[search,setSearch]=useState("") //search :the current search text setSearch:fun that update 
 const [selectedfilter,setselectedfilter]=useState("All foods")
