@@ -1,34 +1,44 @@
-import { BrowserRouter, Routes, Route } from "react-router";
-import HealthyFood from "./Healthyfood";
-import HealthyRecipes from "./HealthyRecipes";
-import RecipeDetails from "./recipe-details";
-import Navbar from "./components/navbar";
-import Footer from "./components/footer";
-import "./App.css";
+import useRecipeActivity from './food/hooks/useRecipeActivity'
+import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom'
+import Layout from './components/layout/Layout'
+import ScrollToTop from './components/layout/ScrollToTop'
+import { paths } from './components/layout/navigation'
+import HealthyFood from './food/pages/HealthyFood'
+import HealthyRecipes from './food/pages/HealthyRecipes'
+import RecipeDetails from './food/pages/RecipeDetails'
+import './food/food.css'
+
 function App() {
+  const { saved, toggleSaved, activity, toggle } = useRecipeActivity()
   return (
     <BrowserRouter>
-      <div className="flex min-h-screen w-full min-w-0 flex-col bg-stone-50">
-        <Navbar />
-        <div className="min-w-0 flex-1">
-          <Routes>
-            <Route path="/" element={<HealthyFood />} />
-            <Route path="/food" element={<HealthyFood />} />
-            <Route
-              path="/recipes"
-              element={<HealthyRecipes />} />
-            <Route
-              path="/recipes/4"
-              element={<RecipeDetails />}   />
-            <Route
-              path="*"
-              element={<p className="px-4 py-16 text-center text-slate-700">
-                  Page not found. </p> }    />
-          </Routes>
-        </div>
-        <Footer />
-      </div>
+      <ScrollToTop />
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path={paths.home} element={<Navigate to={paths.food} replace />} />
+          <Route path="/food" element={<Navigate to={paths.food} replace />} />
+          <Route path={paths.food} element={<HealthyFood />} />
+          <Route path={paths.recipes} element={<HealthyRecipes saved={saved} toggleSaved={toggleSaved} />} />
+          <Route
+            path={paths.recipes + '/:id'}
+            element={
+              <RecipeDetails activity={activity} toggle={toggle} saved={saved} toggleSaved={toggleSaved} />
+            }
+          />
+          <Route
+            path="*"
+            element={
+              <div className="p-10 text-center">
+                <h1 className="text-headline-md">This page is unavailable in this version of FitLife.</h1>
+                <Link className="text-primary underline" to={paths.food}>
+                  Back to Healthy Food
+                </Link>
+              </div>
+            }
+          />
+        </Route>
+      </Routes>
     </BrowserRouter>
-  );
+  )
 }
-export default App;
+export default App

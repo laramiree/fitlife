@@ -1,0 +1,66 @@
+.food-page button:not(:disabled) {
+  cursor: pointer;
+}
+.food-page button:disabled {
+  opacity: 0.5;
+}
+.food-page .filled {
+  font-variation-settings: 'FILL' 1;
+}
+.food-page {
+  overflow-wrap: anywhere;
+}
+.food-page .material-symbols-outlined {
+  flex-shrink: 0;
+}
+@media print {
+  body:has(.food-page) :is(header, footer, nav, button, .no-print) {
+    display: none;
+  }
+  body:has(.food-page) main {
+    padding-top: 0;
+  }
+  .food-page {
+    print-color-adjust: exact;
+  }
+  .food-page li {
+    break-inside: avoid;
+  }
+}
+
+@media (max-width: 1199px) {
+  .food-page .recipe-stats > div,
+  .food-page .recipe-stats > div:last-child > div:first-child {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+}
+@media (max-width: 369px) {
+  .food-page.px-gutter-lg,
+  .food-page .px-gutter-lg,
+  .food-page .px-margin {
+    padding-inline: 1rem;
+  }
+  .food-page h1,
+  .food-page h2.text-headline-lg {
+    font-size: 1.75rem;
+  }
+}
+
+.food-page img[data-photo='/image/alaskan.jpg'] {
+  transform: scale(1.52);
+}
+.food-page img[data-photo='/image/golden.jpg'],
+.food-page img[data-photo='/image/spinach.jpg'] {
+  transform: scale(1.32);
+  transform-origin: center 74%;
+}
+.food-page img[data-photo='/image/cod.jpg'] {
+  transform: scale(1.63);
+  transform-origin: 62% 55%;
+}
+.food-page img[data-photo='/image/mediterranan.jpg'] {
+  transform: scale(1.16);
+  transform-origin: center 70%;
+}
