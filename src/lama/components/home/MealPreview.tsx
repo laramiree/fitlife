@@ -1,3 +1,4 @@
+import type { HomeProgress } from '../../hooks/useHomeProgress'
 import { useState } from 'react'
 import Dialog from '../Dialog'
 import Icon from '../../../components/ui/Icon'
@@ -15,10 +16,9 @@ const meals = [
   },
   { label: 'Dinner', icon: 'dinner_dining', color: 'text-secondary-fixed-dim', name: 'Lemon Herb Chicken' },
 ]
-export default function MealPreview() {
+export default function MealPreview({ progress }: { progress: HomeProgress }) {
   const [open, setOpen] = useState(false)
-  const [water, setWater] = useState(0)
-  const [moved, setMoved] = useState(false)
+  const { water, setWater, moved, setMoved } = progress
   return (
     <section className="w-full bg-surface-container-low py-space-xl" id="tracker">
       <div className="max-w-7xl mx-auto px-gutter-lg max-[389px]:px-5">

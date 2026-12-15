@@ -5,9 +5,14 @@ import Icon from '../../../components/ui/Icon'
 import Dialog from '../Dialog'
 import type { Program } from '../../types/home'
 
-export default function ProgramCard({ program }: { program: Program }) {
+type Props = {
+  program: Program
+  completed: string[]
+  setCompleted: (items: string[]) => void
+}
+
+export default function ProgramCard({ program, completed, setCompleted }: Props) {
   const [open, setOpen] = useState(false)
-  const [completed, setCompleted] = useState<string[]>([])
   const featured = program.tag === 'Strength Training'
   const facts = [
     { label: 'Focus', value: program.focus },

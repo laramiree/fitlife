@@ -1,10 +1,10 @@
+import type { HomeProgress } from '../../hooks/useHomeProgress'
 import SectionTitle from '../SectionTitle'
-import { useState } from 'react'
 import { goals } from '../../data/siteData'
 import Icon from '../../../components/ui/Icon'
 
-export default function Goals() {
-  const [selectedGoal, setSelectedGoal] = useState('')
+export default function Goals({ progress }: { progress: HomeProgress }) {
+  const { selectedGoal, setSelectedGoal } = progress
   return (
     <section className="w-full bg-surface-container-low py-space-xl" id="goals">
       <div className="max-w-7xl mx-auto px-gutter-lg max-[389px]:px-5">

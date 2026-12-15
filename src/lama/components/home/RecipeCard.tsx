@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import type { Recipe } from '../../types/home'
 import Dialog from '../Dialog'
-import salmon from '../../assets/salmon.jpg'
+import salmon from '../../../nutrition/assets/meal-salmon-quinoa.jpg'
 import berry from '../../assets/berry.png'
-import chicken from '../../assets/chicken.jpg'
+import chicken from '../../../nutrition/assets/meal-grilled-chicken-asparagus.jpg'
 import Icon from '../../../components/ui/Icon'
 
 import type { Favorites } from '../../../food/types/catalog'

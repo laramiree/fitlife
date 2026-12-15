@@ -7,6 +7,7 @@ import { paths } from './components/layout/navigation'
 import HealthyFood from './food/pages/HealthyFood'
 import HealthyRecipes from './food/pages/HealthyRecipes'
 import RecipeDetails from './food/pages/RecipeDetails'
+import useHomeProgress from './lama/hooks/useHomeProgress'
 import Home from './lama/pages/Home'
 import About from './lama/pages/About'
 import Contact from './lama/pages/Contact'
@@ -24,6 +25,7 @@ import './food/food.css'
 
 function App() {
   const [bookmarks, setBookmarks] = useState<string[]>([])
+  const progress = useHomeProgress()
   const session = usePlannerSession()
   const { saved, toggleSaved, activity, toggle } = useRecipeActivity(session.planned)
   return (
@@ -31,7 +33,10 @@ function App() {
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>
-          <Route path={paths.home} element={<Home saved={saved} toggleSaved={toggleSaved} />} />
+          <Route
+            path={paths.home}
+            element={<Home progress={progress} saved={saved} toggleSaved={toggleSaved} />}
+          />
           <Route path={paths.about} element={<About />} />
           <Route path="/about" element={<Navigate to={paths.about} replace />} />
           <Route path={paths.contact} element={<Contact />} />

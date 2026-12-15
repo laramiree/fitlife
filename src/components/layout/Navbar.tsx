@@ -151,9 +151,17 @@ export default function Navbar() {
           panel
         }
       >
-        <Link to={paths.home} onClick={close} className="block px-3 py-2 text-sm font-medium">
+        <NavLink
+          end
+          to={paths.home}
+          onClick={close}
+          className={({ isActive }) =>
+            'block px-3 py-2 text-sm rounded-xl ' +
+            (isActive ? 'text-[#34d399] font-semibold bg-[#10b981]/20' : 'font-medium')
+          }
+        >
           Home
-        </Link>
+        </NavLink>
         {navGroups.map((group) => (
           <div className="flex flex-col gap-1" key={group.label}>
             <h2

@@ -10,7 +10,9 @@ import Journey from '../components/home/Journey'
 import useHome from '../hooks/useHome'
 
 import type { Favorites } from '../../food/types/catalog'
-export default function Home({ saved, toggleSaved }: Favorites) {
+import type { HomeProgress } from '../hooks/useHomeProgress'
+
+export default function Home({ saved, toggleSaved, progress }: Favorites & { progress: HomeProgress }) {
   const { recipes, programs, status } = useHome()
   const { hash } = useLocation()
   useEffect(() => {
@@ -20,11 +22,11 @@ export default function Home({ saved, toggleSaved }: Favorites) {
     <div className="lama-page flex flex-col w-full">
       <title>Home | FitLife</title>
       <HomeHero />
-      <Goals />
+      <Goals progress={progress} />
       <HowItWorks />
       <Recipes recipes={recipes} status={status} saved={saved} toggleSaved={toggleSaved} />
-      <Programs programs={programs} status={status} />
-      <MealPreview />
+      <Programs progress={progress} programs={programs} status={status} />
+      <MealPreview progress={progress} />
       <Journey />
     </div>
   )
