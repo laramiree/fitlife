@@ -1,0 +1,22 @@
+.lama-page section[id] {
+  scroll-margin-top: 6rem;
+}
+.lama-page button,
+.lama-page select {
+  cursor: pointer;
+}
+.lama-page :focus-visible {
+  outline: 2px solid var(--color-primary-container);
+  outline-offset: 3px;
+}
+.lama-page .filled {
+  font-variation-settings: 'FILL' 1;
+}
+.lama-page .animate-pulse {
+  animation-duration: 4s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lama-page .animate-pulse {
+    animation: none;
+  }
+}

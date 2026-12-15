@@ -1,0 +1,869 @@
+{
+  "type": "mealPlanner",
+  "targets": {
+    "kcal": 2100,
+    "protein": 160,
+    "carbs": 200,
+    "fats": 65
+  },
+  "slots": [
+    {
+      "id": "breakfast",
+      "slot": "Meal 1 · Breakfast",
+      "time": "8:00 AM",
+      "label": "B-Fast"
+    },
+    {
+      "id": "lunch",
+      "slot": "Meal 2 · Lunch",
+      "time": "12:30 PM",
+      "label": "Lunch"
+    },
+    {
+      "id": "dinner",
+      "slot": "Meal 3 · Evening Dinner",
+      "time": "7:00 PM",
+      "label": "Dinner"
+    },
+    {
+      "id": "snack",
+      "slot": "Meal 4 · Post-Workout Snack",
+      "time": "4:00 PM",
+      "label": "Snack"
+    },
+    {
+      "id": "extra",
+      "slot": "Extra Supplement",
+      "label": "Extra",
+      "time": "5:30 PM"
+    }
+  ],
+  "menu": [
+    [
+      "Chia Pudding",
+      "Salmon Quinoa",
+      "Seared Cod",
+      "Matcha Frappé"
+    ],
+    [
+      "Egg Whites & Rye",
+      "Turkey Wrap",
+      "Grilled Chicken & Asp",
+      "Almonds & Whey"
+    ],
+    [
+      "Chia Pudding",
+      "Salmon Quinoa",
+      "Seared Cod",
+      "Matcha Frappé"
+    ],
+    [
+      "Greek Parfait",
+      "Steak & Sweet Potato",
+      "Tofu Stir Fry",
+      "Peanut Butter Bar"
+    ],
+    [
+      "Avocado Toast",
+      "Tuna Nicoise",
+      "Bison Patty Bowl",
+      "Rice Cake & Honey"
+    ],
+    [
+      "Protein Waffles",
+      "Chicken Rice Bowl",
+      "Turkey Meatballs",
+      "Electrolyte Crunch"
+    ],
+    [
+      "Veggie Frittata",
+      "Lentil Herb Bowl",
+      "Halibut Skillet",
+      "Casein Mousse"
+    ]
+  ],
+  "meals": [
+    {
+      "name": "Chia Pudding",
+      "title": "Overnight Chia Seed Protein Pudding",
+      "slot": 0,
+      "kcal": 320,
+      "protein": 24,
+      "carbs": 32,
+      "fats": 12,
+      "prepMinutes": 10,
+      "tags": [
+        "High Protein",
+        "Gluten-Free"
+      ],
+      "image": "meal-chia-pudding.jpg",
+      "ingredients": [
+        {
+          "name": "Organic Black Chia Seeds",
+          "amount": "30 g"
+        },
+        {
+          "name": "Unsweetened Almond Milk",
+          "amount": "180 ml"
+        },
+        {
+          "name": "Vanilla Protein Powder",
+          "amount": "1 scoop"
+        },
+        {
+          "name": "Fresh Raspberries",
+          "amount": "60 g"
+        }
+      ],
+      "method": "Whisk the milk with protein powder, stir in the chia seeds and refrigerate overnight. Finish with berries."
+    },
+    {
+      "name": "Egg Whites & Rye",
+      "title": "Egg Whites & Rye",
+      "slot": 0,
+      "kcal": 300,
+      "protein": 26,
+      "carbs": 30,
+      "fats": 8,
+      "prepMinutes": 12,
+      "tags": [
+        "Lean Protein",
+        "Whole Grain"
+      ],
+      "image": "meal-egg-whites-rye.jpg",
+      "ingredients": [
+        {
+          "name": "Egg Whites",
+          "amount": "4"
+        },
+        {
+          "name": "Rye Bread",
+          "amount": "2 slices"
+        },
+        {
+          "name": "Spinach",
+          "amount": "1 handful"
+        }
+      ],
+      "method": "Toast the rye. Wilt the spinach, add the egg whites and scramble until set. Serve on the toast."
+    },
+    {
+      "name": "Greek Parfait",
+      "title": "Greek Parfait",
+      "slot": 0,
+      "kcal": 340,
+      "protein": 22,
+      "carbs": 36,
+      "fats": 10,
+      "prepMinutes": 8,
+      "tags": [
+        "Probiotic",
+        "Calcium"
+      ],
+      "image": "meal-greek-parfait.jpg",
+      "ingredients": [
+        {
+          "name": "Greek Yogurt",
+          "amount": "200 g"
+        },
+        {
+          "name": "Fresh Berries",
+          "amount": "80 g"
+        },
+        {
+          "name": "Granola",
+          "amount": "35 g"
+        }
+      ],
+      "method": "Layer yogurt and berries in a glass. Add granola just before serving."
+    },
+    {
+      "name": "Avocado Toast",
+      "title": "Avocado Toast",
+      "slot": 0,
+      "kcal": 360,
+      "protein": 14,
+      "carbs": 34,
+      "fats": 19,
+      "prepMinutes": 10,
+      "tags": [
+        "Healthy Fats",
+        "Fibre"
+      ],
+      "image": "meal-avocado-toast.jpg",
+      "ingredients": [
+        {
+          "name": "Avocado",
+          "amount": "1/2"
+        },
+        {
+          "name": "Wholegrain Bread",
+          "amount": "2 slices"
+        },
+        {
+          "name": "Boiled Egg",
+          "amount": "1"
+        }
+      ],
+      "method": "Toast the bread, mash the avocado over it and top with sliced egg."
+    },
+    {
+      "name": "Protein Waffles",
+      "title": "Protein Waffles",
+      "slot": 0,
+      "kcal": 390,
+      "protein": 28,
+      "carbs": 42,
+      "fats": 11,
+      "prepMinutes": 15,
+      "tags": [
+        "High Protein",
+        "Pre-Workout"
+      ],
+      "image": "meal-protein-waffles.jpg",
+      "ingredients": [
+        {
+          "name": "Oats",
+          "amount": "50 g"
+        },
+        {
+          "name": "Egg",
+          "amount": "1"
+        },
+        {
+          "name": "Vanilla Protein Powder",
+          "amount": "1 scoop"
+        },
+        {
+          "name": "Milk",
+          "amount": "100 ml"
+        }
+      ],
+      "method": "Blend into a thick batter and cook in a hot waffle iron until golden and set."
+    },
+    {
+      "name": "Veggie Frittata",
+      "title": "Veggie Frittata",
+      "slot": 0,
+      "kcal": 330,
+      "protein": 25,
+      "carbs": 18,
+      "fats": 17,
+      "prepMinutes": 20,
+      "tags": [
+        "Low Carb",
+        "Micronutrients"
+      ],
+      "image": "meal-veggie-frittata.jpg",
+      "ingredients": [
+        {
+          "name": "Eggs",
+          "amount": "3"
+        },
+        {
+          "name": "Peppers",
+          "amount": "1/2"
+        },
+        {
+          "name": "Spinach",
+          "amount": "1 handful"
+        },
+        {
+          "name": "Feta",
+          "amount": "25 g"
+        }
+      ],
+      "method": "Soften diced peppers and spinach in a skillet. Pour in beaten eggs, crumble feta on top and cook covered until set."
+    },
+    {
+      "name": "Salmon Quinoa",
+      "title": "Mediterranean Salmon Quinoa Bowl",
+      "slot": 1,
+      "kcal": 520,
+      "protein": 42,
+      "carbs": 38,
+      "fats": 18,
+      "prepMinutes": 25,
+      "tags": [
+        "High Protein",
+        "Omega-3"
+      ],
+      "image": "meal-salmon-quinoa.jpg",
+      "ingredients": [
+        {
+          "name": "Wild Alaskan Salmon",
+          "amount": "150 g"
+        },
+        {
+          "name": "Tri-Color Organic Quinoa",
+          "amount": "1 cup cooked"
+        },
+        {
+          "name": "Greek Feta",
+          "amount": "30 g"
+        },
+        {
+          "name": "Cucumber",
+          "amount": "1/2"
+        }
+      ],
+      "method": "Pan-sear the salmon until cooked through. Layer it over the quinoa with diced cucumber and crumbled feta."
+    },
+    {
+      "name": "Turkey Wrap",
+      "title": "Turkey Wrap",
+      "slot": 1,
+      "kcal": 470,
+      "protein": 38,
+      "carbs": 40,
+      "fats": 14,
+      "prepMinutes": 12,
+      "tags": [
+        "Lean Protein",
+        "Fibre"
+      ],
+      "image": "meal-turkey-wrap.jpg",
+      "ingredients": [
+        {
+          "name": "Cooked Turkey",
+          "amount": "130 g"
+        },
+        {
+          "name": "Wholegrain Wrap",
+          "amount": "1"
+        },
+        {
+          "name": "Lettuce",
+          "amount": "2 leaves"
+        },
+        {
+          "name": "Hummus",
+          "amount": "2 tbsp"
+        }
+      ],
+      "method": "Spread hummus on the wrap, layer on the turkey and lettuce, then roll tightly and slice."
+    },
+    {
+      "name": "Steak & Sweet Potato",
+      "title": "Steak & Sweet Potato",
+      "slot": 1,
+      "kcal": 610,
+      "protein": 45,
+      "carbs": 44,
+      "fats": 24,
+      "prepMinutes": 30,
+      "tags": [
+        "Iron Rich",
+        "Glycogen"
+      ],
+      "image": "meal-steak-sweet-potato.jpg",
+      "ingredients": [
+        {
+          "name": "Steak",
+          "amount": "170 g"
+        },
+        {
+          "name": "Sweet Potato",
+          "amount": "1"
+        },
+        {
+          "name": "Broccoli",
+          "amount": "1 cup"
+        }
+      ],
+      "method": "Roast cubed sweet potato. Sear the steak, let it rest and slice. Add steamed broccoli."
+    },
+    {
+      "name": "Tuna Nicoise",
+      "title": "Tuna Nicoise",
+      "slot": 1,
+      "kcal": 480,
+      "protein": 40,
+      "carbs": 26,
+      "fats": 22,
+      "prepMinutes": 18,
+      "tags": [
+        "Omega-3",
+        "Low Carb"
+      ],
+      "image": "meal-tuna-nicoise.jpg",
+      "ingredients": [
+        {
+          "name": "Tuna",
+          "amount": "1 can"
+        },
+        {
+          "name": "Boiled Egg",
+          "amount": "1"
+        },
+        {
+          "name": "Green Beans",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Potatoes",
+          "amount": "120 g"
+        }
+      ],
+      "method": "Boil potatoes and beans until tender. Drain and combine with tuna and sliced egg."
+    },
+    {
+      "name": "Chicken Rice Bowl",
+      "title": "Chicken Rice Bowl",
+      "slot": 1,
+      "kcal": 550,
+      "protein": 44,
+      "carbs": 52,
+      "fats": 14,
+      "prepMinutes": 22,
+      "tags": [
+        "High Protein",
+        "Post-Workout"
+      ],
+      "image": "meal-chicken-rice-bowl.jpg",
+      "ingredients": [
+        {
+          "name": "Cooked Chicken",
+          "amount": "150 g"
+        },
+        {
+          "name": "Brown Rice",
+          "amount": "1 cup cooked"
+        },
+        {
+          "name": "Peas",
+          "amount": "1/2 cup"
+        }
+      ],
+      "method": "Steam the peas and warm the rice. Top with sliced cooked chicken."
+    },
+    {
+      "name": "Lentil Herb Bowl",
+      "title": "Lentil Herb Bowl",
+      "slot": 1,
+      "kcal": 430,
+      "protein": 26,
+      "carbs": 54,
+      "fats": 10,
+      "prepMinutes": 20,
+      "tags": [
+        "Plant Protein",
+        "Fibre"
+      ],
+      "image": "meal-lentil-herb-bowl.jpg",
+      "ingredients": [
+        {
+          "name": "Cooked Lentils",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Parsley",
+          "amount": "1 handful"
+        },
+        {
+          "name": "Tomatoes",
+          "amount": "2"
+        },
+        {
+          "name": "Lemon",
+          "amount": "1/2"
+        }
+      ],
+      "method": "Combine lentils with chopped parsley and tomatoes. Dress with fresh lemon juice."
+    },
+    {
+      "name": "Seared Cod",
+      "title": "Pan-Seared Cod with Asparagus & Herb Butter",
+      "slot": 2,
+      "kcal": 440,
+      "protein": 46,
+      "carbs": 8,
+      "fats": 16,
+      "prepMinutes": 20,
+      "tags": [
+        "Keto Friendly",
+        "Low Carb"
+      ],
+      "image": "cod.png",
+      "ingredients": [
+        {
+          "name": "Fresh Atlantic Cod",
+          "amount": "180 g"
+        },
+        {
+          "name": "Fresh Green Asparagus",
+          "amount": "1 bunch"
+        },
+        {
+          "name": "Herb Butter",
+          "amount": "1 tbsp"
+        }
+      ],
+      "method": "Sear the cod in herb butter until opaque and flaky. Sauté the trimmed asparagus and serve alongside the fish."
+    },
+    {
+      "name": "Grilled Chicken & Asp",
+      "title": "Grilled Chicken & Asparagus",
+      "slot": 2,
+      "kcal": 460,
+      "protein": 48,
+      "carbs": 14,
+      "fats": 18,
+      "prepMinutes": 24,
+      "tags": [
+        "Lean Protein",
+        "Low Carb"
+      ],
+      "image": "meal-grilled-chicken-asparagus.jpg",
+      "ingredients": [
+        {
+          "name": "Chicken Breast",
+          "amount": "180 g"
+        },
+        {
+          "name": "Fresh Green Asparagus",
+          "amount": "1 bunch"
+        },
+        {
+          "name": "Lemon",
+          "amount": "1/2"
+        }
+      ],
+      "method": "Grill the chicken until cooked through. Grill the trimmed asparagus and squeeze lemon over both."
+    },
+    {
+      "name": "Tofu Stir Fry",
+      "title": "Tofu Stir Fry",
+      "slot": 2,
+      "kcal": 420,
+      "protein": 30,
+      "carbs": 34,
+      "fats": 18,
+      "prepMinutes": 18,
+      "tags": [
+        "Plant Protein",
+        "Vegan"
+      ],
+      "image": "meal-tofu-stir-fry.jpg",
+      "ingredients": [
+        {
+          "name": "Firm Tofu",
+          "amount": "180 g"
+        },
+        {
+          "name": "Mixed Vegetables",
+          "amount": "2 cups"
+        },
+        {
+          "name": "Soy Sauce",
+          "amount": "1 tbsp"
+        }
+      ],
+      "method": "Pat the tofu dry, cube and brown it. Add the vegetables and stir-fry with soy sauce."
+    },
+    {
+      "name": "Bison Patty Bowl",
+      "title": "Bison Patty Bowl",
+      "slot": 2,
+      "kcal": 580,
+      "protein": 48,
+      "carbs": 36,
+      "fats": 26,
+      "prepMinutes": 25,
+      "tags": [
+        "Iron Rich",
+        "High Protein"
+      ],
+      "image": "meal-bison-patty-bowl.jpg",
+      "ingredients": [
+        {
+          "name": "Bison Patty",
+          "amount": "1"
+        },
+        {
+          "name": "Brown Rice",
+          "amount": "1 cup cooked"
+        },
+        {
+          "name": "Salad Greens",
+          "amount": "1 cup"
+        }
+      ],
+      "method": "Cook the patty through in a skillet and serve with warm rice and greens."
+    },
+    {
+      "name": "Turkey Meatballs",
+      "title": "Turkey Meatballs",
+      "slot": 2,
+      "kcal": 500,
+      "protein": 44,
+      "carbs": 30,
+      "fats": 20,
+      "prepMinutes": 28,
+      "tags": [
+        "Lean Protein",
+        "Meal Prep"
+      ],
+      "image": "meal-turkey-meatballs.jpg",
+      "ingredients": [
+        {
+          "name": "Ground Turkey",
+          "amount": "170 g"
+        },
+        {
+          "name": "Breadcrumbs",
+          "amount": "25 g"
+        },
+        {
+          "name": "Tomato Sauce",
+          "amount": "1 cup"
+        }
+      ],
+      "method": "Mix the turkey with breadcrumbs. Shape into balls, brown and simmer in sauce until fully cooked."
+    },
+    {
+      "name": "Halibut Skillet",
+      "title": "Halibut Skillet",
+      "slot": 2,
+      "kcal": 450,
+      "protein": 45,
+      "carbs": 12,
+      "fats": 20,
+      "prepMinutes": 22,
+      "tags": [
+        "Omega-3",
+        "Low Carb"
+      ],
+      "image": "meal-halibut-skillet.jpg",
+      "ingredients": [
+        {
+          "name": "Halibut",
+          "amount": "180 g"
+        },
+        {
+          "name": "Cherry Tomatoes",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Zucchini",
+          "amount": "1"
+        }
+      ],
+      "method": "Sauté sliced zucchini and tomatoes. Add halibut and cook covered until opaque and flaky."
+    },
+    {
+      "name": "Matcha Frappé",
+      "title": "Matcha Green Tea Protein Frappé",
+      "slot": 3,
+      "kcal": 210,
+      "protein": 20,
+      "carbs": 12,
+      "fats": 6,
+      "prepMinutes": 5,
+      "tags": [
+        "Recovery",
+        "Antioxidant"
+      ],
+      "image": "meal-matcha-frappe.jpg",
+      "ingredients": [
+        {
+          "name": "Ceremonial Matcha Powder",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Coconut Water",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Whey Isolate",
+          "amount": "1 scoop"
+        },
+        {
+          "name": "Ice",
+          "amount": "1 cup"
+        }
+      ],
+      "method": "Dissolve the matcha in a splash of warm water. Blend with coconut water, whey and ice until frothy."
+    },
+    {
+      "name": "Almonds & Whey",
+      "title": "Almonds & Whey",
+      "slot": 3,
+      "kcal": 260,
+      "protein": 24,
+      "carbs": 10,
+      "fats": 14,
+      "prepMinutes": 2,
+      "tags": [
+        "Healthy Fats",
+        "Recovery"
+      ],
+      "image": "meal-almonds-whey.jpg",
+      "ingredients": [
+        {
+          "name": "Almonds",
+          "amount": "30 g"
+        },
+        {
+          "name": "Whey Isolate",
+          "amount": "1 scoop"
+        },
+        {
+          "name": "Water",
+          "amount": "250 ml"
+        }
+      ],
+      "method": "Shake whey with water and serve with the almonds."
+    },
+    {
+      "name": "Peanut Butter Bar",
+      "title": "Peanut Butter Bar",
+      "slot": 3,
+      "kcal": 240,
+      "protein": 18,
+      "carbs": 22,
+      "fats": 11,
+      "prepMinutes": 3,
+      "tags": [
+        "Energy",
+        "Fibre"
+      ],
+      "image": "meal-peanut-butter-bar.jpg",
+      "ingredients": [
+        {
+          "name": "Peanut Butter",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Oats",
+          "amount": "30 g"
+        },
+        {
+          "name": "Protein Powder",
+          "amount": "15 g"
+        }
+      ],
+      "method": "Mix the ingredients with a splash of water. Press into a bar and chill until firm."
+    },
+    {
+      "name": "Rice Cake & Honey",
+      "title": "Rice Cake & Honey",
+      "slot": 3,
+      "kcal": 180,
+      "protein": 6,
+      "carbs": 34,
+      "fats": 3,
+      "prepMinutes": 2,
+      "tags": [
+        "Quick Carbs",
+        "Pre-Workout"
+      ],
+      "image": "meal-rice-cake-honey.jpg",
+      "ingredients": [
+        {
+          "name": "Rice Cakes",
+          "amount": "2"
+        },
+        {
+          "name": "Honey",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Banana",
+          "amount": "1/2"
+        }
+      ],
+      "method": "Slice the banana onto the rice cakes and drizzle with honey."
+    },
+    {
+      "name": "Electrolyte Crunch",
+      "title": "Electrolyte Crunch",
+      "slot": 3,
+      "kcal": 170,
+      "protein": 8,
+      "carbs": 18,
+      "fats": 7,
+      "prepMinutes": 4,
+      "tags": [
+        "Hydration",
+        "Minerals"
+      ],
+      "image": "meal-electrolyte-crunch.jpg",
+      "ingredients": [
+        {
+          "name": "Coconut Water",
+          "amount": "250 ml"
+        },
+        {
+          "name": "Granola",
+          "amount": "30 g"
+        },
+        {
+          "name": "Greek Yogurt",
+          "amount": "100 g"
+        }
+      ],
+      "method": "Top the yogurt with granola and serve with chilled coconut water."
+    },
+    {
+      "name": "Casein Mousse",
+      "title": "Casein Mousse",
+      "slot": 3,
+      "kcal": 220,
+      "protein": 26,
+      "carbs": 8,
+      "fats": 9,
+      "prepMinutes": 6,
+      "tags": [
+        "Slow Protein",
+        "Night Recovery"
+      ],
+      "image": "meal-casein-mousse.jpg",
+      "ingredients": [
+        {
+          "name": "Casein Protein",
+          "amount": "1 scoop"
+        },
+        {
+          "name": "Cocoa Powder",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Milk",
+          "amount": "120 ml"
+        }
+      ],
+      "method": "Whisk casein with cocoa and gradually add cold milk. Chill the thick mousse before serving."
+    },
+    {
+      "name": "Electrolyte & Amino Blend",
+      "title": "Electrolyte & Amino Blend",
+      "slot": 4,
+      "kcal": 90,
+      "protein": 12,
+      "carbs": 6,
+      "fats": 6,
+      "tags": [
+        "Hydration",
+        "Recovery"
+      ],
+      "image": "meal-electrolyte-amino.jpg",
+      "prepMinutes": 3,
+      "ingredients": [
+        {
+          "name": "Electrolyte Mix",
+          "amount": "1 serving"
+        },
+        {
+          "name": "Amino Blend",
+          "amount": "1 serving"
+        },
+        {
+          "name": "Water",
+          "amount": "400 ml"
+        }
+      ],
+      "method": "Stir the mixes into cold water until dissolved and serve over ice."
+    }
+  ]
+}

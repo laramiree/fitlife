@@ -1,0 +1,1221 @@
+[
+  {
+    "id": "1",
+    "name": "Overnight Chia Seed Protein Pudding",
+    "description": "Creamy chia pudding with protein, topped with berries.",
+    "image": "/image/chia.jpg",
+    "mealType": "Breakfast",
+    "time": 10,
+    "difficulty": "Easy",
+    "calories": 320,
+    "protein": 24,
+    "carbs": 32,
+    "fats": 12,
+    "tags": "High Protein, Gluten-Free",
+    "type": "recipe",
+    "summary": "Creamy almond milk chia pudding layered with organic wild blueberries and roasted pumpkin seeds.",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 1,
+    "tip": "Stir a second time before chilling to break up clumps. Allow overnight chilling in addition to the prep time.",
+    "items": [
+      {
+        "quantity": 2.0,
+        "label": "tbsp chia seeds"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup almond milk"
+      },
+      {
+        "quantity": 1.0,
+        "label": "scoop vanilla protein powder"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup wild blueberries"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp roasted pumpkin seeds"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mix the base",
+        "text": "Whisk almond milk and protein powder until smooth."
+      },
+      {
+        "title": "Stir and chill",
+        "text": "Mix in the chia, wait five minutes and stir again. Cover and refrigerate overnight."
+      },
+      {
+        "title": "Layer the pudding",
+        "text": "Spoon into a glass, alternating with the berries. Scatter pumpkin seeds on top."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Golden Turmeric Tofu & Avocado",
+    "description": "Pan-seared turmeric-seasoned organic tofu with baby spinach, cherry tomatoes, and sliced avocado on rye.",
+    "image": "/image/golden.jpg",
+    "mealType": "Breakfast",
+    "time": 15,
+    "difficulty": "Easy",
+    "calories": 380,
+    "protein": 22,
+    "carbs": 18,
+    "fats": 22,
+    "tags": "Vegan, Dairy-Free",
+    "type": "recipe",
+    "title": "Golden Turmeric Tofu & Avocado Scramble",
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 1,
+    "tip": "Pat the tofu dry before crumbling so it browns evenly.",
+    "items": [
+      {
+        "quantity": 150.0,
+        "label": "g firm tofu"
+      },
+      {
+        "quantity": 0.5,
+        "label": "tsp turmeric"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp olive oil"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup baby spinach"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup cherry tomatoes"
+      },
+      {
+        "quantity": 0.5,
+        "label": "avocado"
+      },
+      {
+        "quantity": 1.0,
+        "label": "slice rye bread"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep the tofu",
+        "text": "Drain the tofu and crumble it with a fork. Halve the tomatoes."
+      },
+      {
+        "title": "Sauté the scramble",
+        "text": "Warm the oil in a skillet. Add tofu and turmeric, stir until golden, then fold in tomatoes and spinach until wilted."
+      },
+      {
+        "title": "Serve on rye",
+        "text": "Toast the bread and top it with the scramble and sliced avocado."
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Spinach & Feta Egg White Omelet",
+    "description": "Fluffy pasture-raised egg whites loaded with wilted baby spinach, oregano, and Greek sheep feta.",
+    "image": "/image/spinach.jpg",
+    "mealType": "Breakfast",
+    "time": 15,
+    "difficulty": "Easy",
+    "calories": 290,
+    "protein": 32,
+    "carbs": 6,
+    "fats": 14,
+    "tags": "high protein,Low Carb",
+    "type": "recipe",
+    "activeTime": 12,
+    "prepTime": 4,
+    "cookTime": 8,
+    "servings": 1,
+    "tip": "Use a wide nonstick pan so the egg whites set evenly.",
+    "items": [
+      {
+        "quantity": 6.0,
+        "label": "egg whites"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup spinach"
+      },
+      {
+        "quantity": 0.25,
+        "label": "cup crumbled feta"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp olive oil"
+      },
+      {
+        "quantity": 0.25,
+        "label": "tsp dried oregano"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Whisk the whites",
+        "text": "Beat the egg whites with oregano until foamy."
+      },
+      {
+        "title": "Wilt the greens",
+        "text": "Warm olive oil in a nonstick pan. Stir in the spinach and cook until wilted."
+      },
+      {
+        "title": "Fold the omelet",
+        "text": "Pour in the egg whites. Lift the edges as they set, scatter feta over half, fold and cook until fully set."
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Mediterranean Salmon Quinoa Bowl",
+    "description": "Grilled Alaskan wild salmon atop tri-color quinoa, kalamata olives, crisp cucumbers, and citrus herb vinaigrette.",
+    "image": "/image/mediterranan.jpg",
+    "mealType": "Lunch",
+    "time": 20,
+    "difficulty": "Medium",
+    "calories": 520,
+    "protein": 42,
+    "carbs": 38,
+    "fats": 18,
+    "tags": "High Protein, Gluten-Free",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "ingredients": [
+      "2 wild Alaskan salmon fillets, approximately 170 g each",
+      "1 cup cooked tri-color quinoa",
+      "1 cup diced Persian cucumbers",
+      "1/2 cup halved cherry tomatoes",
+      "1/4 cup pitted kalamata olives",
+      "1/4 cup crumbled feta cheese",
+      "2 tbsp extra virgin olive oil",
+      "1 fresh lemon, juiced and zested",
+      "1 tbsp chopped fresh dill",
+      "1 garlic clove, minced",
+      "Salt and black pepper to taste"
+    ],
+    "instructions": [
+      "Cook and fluff the quinoa: prepare the quinoa according to its package instructions, then fluff with a fork. Measure 1 cup of cooked quinoa for the bowls.",
+      "Season the salmon: pat the fillets dry and season with salt, black pepper, and some lemon zest.",
+      "Sear the salmon: heat 1 tbsp olive oil in a frying pan over medium-high heat. Place the salmon skin-side down, cook until the skin is crisp, then turn and finish cooking until cooked through.",
+      "Whisk the vinaigrette: mix the remaining olive oil with lemon juice, minced garlic, chopped dill, and a pinch of salt.",
+      "Assemble the bowls: divide the quinoa, cucumber, tomatoes, and olives between two bowls. Add the salmon and feta, then spoon the vinaigrette over the top."
+    ],
+    "type": "recipe",
+    "intro": "Tender pan-seared wild Alaskan salmon fillet resting on warm tri-color quinoa, accompanied by crisp Persian cucumbers, kalamata olives, organic cherry tomatoes, crumbled sheep milk feta, and finished with a zesty lemon-dill vinaigrette.",
+    "tip": "For optimal omega-3 retention and signature crisp texture, cook salmon skin-side down over medium-high heat until the flesh turns opaque three-quarters of the way up. Flip and sear only briefly for the last 60-90 seconds.",
+    "items": [
+      {
+        "quantity": 2.0,
+        "label": "wild Alaskan salmon fillets",
+        "note": "(6 oz each, skin-on)"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup cooked tri-color quinoa",
+        "note": "(rinsed and fluffed)"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup diced Persian cucumbers",
+        "note": "Crisp and unpeeled for extra fiber"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup halved organic cherry tomatoes",
+        "note": ""
+      },
+      {
+        "quantity": 0.25,
+        "label": "cup pitted kalamata olives",
+        "note": "Thinly sliced"
+      },
+      {
+        "quantity": 2.0,
+        "label": "tbsp authentic Greek sheep feta",
+        "note": "Crumbled fresh from brine"
+      },
+      {
+        "quantity": 2.0,
+        "label": "tbsp extra virgin cold-pressed olive oil",
+        "note": ""
+      },
+      {
+        "quantity": 1.0,
+        "label": "fresh organic lemon",
+        "note": "Freshly juiced & finely zested"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp fresh aromatic dill",
+        "note": "Finely chopped tender sprigs"
+      },
+      {
+        "quantity": 1.0,
+        "label": "clove garlic, sea salt & cracked black pepper",
+        "note": "Minced fresh"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cook & Fluff Quinoa",
+        "time": "15 mins",
+        "text": "Simmer rinsed quinoa in low-sodium vegetable broth or filtered water with a pinch of sea salt for 15 minutes until light and fluffy. Remove from heat, let stand covered for 5 minutes, then fluff gently with a fork and let cool to room temperature."
+      },
+      {
+        "title": "Season Salmon Fillets",
+        "time": "3 mins",
+        "text": "Thoroughly pat the Alaskan salmon fillets dry with paper towels to ensure a crisp skin. Season flesh and skin generously with sea salt, freshly cracked black pepper, and freshly grated lemon zest."
+      },
+      {
+        "title": "Sear to Crispy Perfection",
+        "time": "8 mins",
+        "text": "Heat 1 tbsp olive oil in a frying pan over medium-high heat. place the salmon skin-side down, cook until the skin is crisp, then turn and finish cooking until cooked through."
+      },
+      {
+        "title": "Whisk Herb Vinaigrette",
+        "time": "2 mins",
+        "text": "In a small ceramic bowl or glass jar, vigorously whisk together the remaining olive oil, freshly squeezed lemon juice, minced garlic, finely chopped dill sprigs, and a pinch of flaky sea salt until lightly emulsified."
+      },
+      {
+        "title": "Assemble & Garnish",
+        "time": "2 mins",
+        "text": "Divide warm quinoa evenly between wide shallow dining bowls. Artfully arrange diced Persian cucumber, halved cherry tomatoes, and sliced kalamata olives in segments. Nest the seared salmon fillet on top, sprinkle crumbled sheep milk feta, and generously spoon over the lemon-dill vinaigrette. Serve immediately!"
+      }
+    ],
+    "profile": {
+      "badge": "Omega-3 Rich • 1,840mg",
+      "fiber": 7,
+      "sodium": 480,
+      "sugar": 4,
+      "potassium": 690,
+      "ratios": [
+        40,
+        30,
+        30
+      ],
+      "note": "Optimal 40/30/30 macro balance engineered for post-workout glycogen replenishment and sustained satiety. Complete essential amino acid profile combined with polyphenols from extra virgin olive oil and kalamata olives."
+    }
+  },
+  {
+    "id": "5",
+    "name": "Lemon Herb Chicken & Roasted Greens",
+    "description": "Tender garlic-herb marinated chicken breast accompanied by charred broccolini and lemon-tahini drizzle.",
+    "image": "/image/herb.jpg",
+    "mealType": "Lunch",
+    "time": 25,
+    "difficulty": "Easy",
+    "calories": 460,
+    "protein": 48,
+    "carbs": 14,
+    "fats": 12,
+    "tags": "High Protein, Dairy-Free",
+    "type": "recipe",
+    "prepTime": 5,
+    "cookTime": 20,
+    "servings": 1,
+    "tip": "Whisk water into tahini a little at a time for a silky dressing.",
+    "items": [
+      {
+        "quantity": 1.0,
+        "label": "chicken breast"
+      },
+      {
+        "quantity": 1.0,
+        "label": "bunch broccolini"
+      },
+      {
+        "quantity": 1.0,
+        "label": "garlic clove"
+      },
+      {
+        "quantity": 1.0,
+        "label": "lemon"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp olive oil"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp tahini"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp chopped rosemary"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Season the chicken",
+        "text": "Heat the oven to 425°F. Slice the breast into even cutlets and rub with olive oil, minced garlic, rosemary and lemon zest."
+      },
+      {
+        "title": "Roast the greens and chicken",
+        "text": "Arrange the cutlets on a sheet pan with the broccolini. Roast until the chicken is fully cooked and the greens are tender."
+      },
+      {
+        "title": "Finish the dressing",
+        "text": "Whisk tahini with lemon juice and a splash of water. Drizzle over the sliced chicken and broccolini."
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Crunchy Rainbow Chickpea Buddha Bowl",
+    "description": "Roasted spiced chickpeas, shredded purple cabbage, edamame, and carrots over brown rice with spicy peanut dressing.",
+    "image": "/image/crunchy.jpg",
+    "mealType": "Lunch",
+    "time": 15,
+    "difficulty": "Easy",
+    "calories": 410,
+    "protein": 19,
+    "carbs": 52,
+    "fats": 15,
+    "tags": "Vegan, Plant-Based",
+    "type": "recipe",
+    "prepTime": 7,
+    "cookTime": 8,
+    "servings": 1,
+    "tip": "Keep the chickpeas separate until serving for extra crunch.",
+    "items": [
+      {
+        "quantity": 0.5,
+        "label": "cup cooked chickpeas"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup cooked brown rice"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup shredded red cabbage"
+      },
+      {
+        "quantity": 0.25,
+        "label": "cup cooked edamame"
+      },
+      {
+        "quantity": 1.0,
+        "label": "carrot"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp peanut butter"
+      },
+      {
+        "quantity": 0.5,
+        "label": "lime"
+      },
+      {
+        "quantity": 0.25,
+        "label": "tsp chili flakes"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Crisp the chickpeas",
+        "text": "Pat chickpeas dry and toast in a hot skillet with half the chili flakes until golden."
+      },
+      {
+        "title": "Make the dressing",
+        "text": "Whisk peanut butter, lime juice, remaining chili flakes and warm water into a pourable sauce."
+      },
+      {
+        "title": "Build your bowl",
+        "text": "Layer rice, cabbage, edamame and grated carrot in a bowl. Top with chickpeas and the dressing."
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Pan-Seared Cod with Asparagus & Herb Butter",
+    "description": "Line-caught cod fillets with crispy golden skin served alongside grilled asparagus and garlic-parsley emulsion.",
+    "image": "/image/cod.jpg",
+    "mealType": "Dinner",
+    "time": 20,
+    "difficulty": "Medium",
+    "calories": 440,
+    "protein": 46,
+    "carbs": 8,
+    "fats": 16,
+    "tags": "High Protein, Keto",
+    "type": "recipe",
+    "prepTime": 5,
+    "cookTime": 15,
+    "servings": 1,
+    "tip": "Dry the fillet before searing and let the crust form before turning.",
+    "items": [
+      {
+        "quantity": 1.0,
+        "label": "cod fillet"
+      },
+      {
+        "quantity": 8.0,
+        "label": "asparagus spears"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp butter"
+      },
+      {
+        "quantity": 1.0,
+        "label": "garlic clove"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp chopped parsley"
+      },
+      {
+        "quantity": 0.5,
+        "label": "lemon"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the vegetables",
+        "text": "Trim asparagus and mince garlic. Pat the cod dry."
+      },
+      {
+        "title": "Sear the cod",
+        "text": "Melt half the butter in a pan and sear the fillet on both sides until cooked through. Transfer to a plate."
+      },
+      {
+        "title": "Make the herb butter",
+        "text": "Add asparagus and garlic to the pan. Sauté until tender, then stir in remaining butter, parsley and lemon juice. Spoon over the cod."
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Grass-Fed Lean Beef Stir-Fry with Bok Choy",
+    "description": "Sliced tender flank steak flash-fried with fresh ginger, tamari, baby bok choy, and red bell peppers.",
+    "image": "/image/grass.jpg",
+    "mealType": "Dinner",
+    "time": 18,
+    "difficulty": "Medium",
+    "calories": 510,
+    "protein": 44,
+    "carbs": 26,
+    "fats": 18,
+    "tags": "High Protein, Gluten-Free",
+    "type": "recipe",
+    "prepTime": 8,
+    "cookTime": 10,
+    "servings": 1,
+    "tip": "Use small batches so the steak sears without steaming.",
+    "items": [
+      {
+        "quantity": 160.0,
+        "label": "g flank steak"
+      },
+      {
+        "quantity": 2.0,
+        "label": "baby bok choy"
+      },
+      {
+        "quantity": 1.0,
+        "label": "red bell pepper"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp gluten-free tamari"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp grated ginger"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp sesame oil"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Slice the ingredients",
+        "text": "Cut steak across the grain into thin strips. Slice the pepper and quarter the bok choy."
+      },
+      {
+        "title": "Sear the steak",
+        "text": "Heat sesame oil in a wide skillet. Stir-fry the strips in batches until cooked through."
+      },
+      {
+        "title": "Toss with vegetables",
+        "text": "Stir-fry pepper, ginger and bok choy until crisp-tender. Return beef to the pan and toss with tamari."
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Sweet Potato & Red Lentil Coconut Curry",
+    "description": "Warming coconut milk stew infused with turmeric, cumin, roasted sweet potato cubes, and split red lentils.",
+    "image": "/image/redlentil.jpg",
+    "mealType": "Dinner",
+    "time": 30,
+    "difficulty": "Easy",
+    "calories": 430,
+    "protein": 18,
+    "carbs": 58,
+    "fats": 14,
+    "tags": "Vegan, Dairy-Free",
+    "type": "recipe",
+    "prepTime": 5,
+    "cookTime": 25,
+    "servings": 1,
+    "tip": "Cut the sweet potato into small, even cubes so it cooks alongside the lentils.",
+    "items": [
+      {
+        "quantity": 0.5,
+        "label": "sweet potato"
+      },
+      {
+        "quantity": 0.25,
+        "label": "cup split red lentils"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup coconut milk"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup vegetable stock"
+      },
+      {
+        "quantity": 0.5,
+        "label": "tsp cumin"
+      },
+      {
+        "quantity": 0.25,
+        "label": "tsp turmeric"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the sweet potato",
+        "text": "Dice the sweet potato finely and toast it in a saucepan with cumin and turmeric."
+      },
+      {
+        "title": "Simmer the lentils",
+        "text": "Rinse the lentils and add to the pan with vegetable stock. Simmer until the potato and lentils are tender."
+      },
+      {
+        "title": "Finish with coconut",
+        "text": "Stir in coconut milk and simmer gently until thickened."
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Superfood Berry Protein Smoothie Bowl",
+    "description": "Thick acai-berry smoothie blended with clean plant protein, crowned with chia seeds, cacao nibs, and kiwi.",
+    "image": "/image/berry.jpg",
+    "mealType": "Snacks & Desserts",
+    "time": 10,
+    "difficulty": "Easy",
+    "calories": 340,
+    "protein": 28,
+    "carbs": 42,
+    "fats": 8,
+    "tags": "High Protein, Plant-Based",
+    "type": "recipe",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 1,
+    "tip": "Start with half the milk and add just enough for the blades to turn.",
+    "items": [
+      {
+        "quantity": 1.0,
+        "label": "cup frozen blueberries"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup frozen acai purée"
+      },
+      {
+        "quantity": 1.0,
+        "label": "scoop plant protein"
+      },
+      {
+        "quantity": 0.5,
+        "label": "cup almond milk"
+      },
+      {
+        "quantity": 1.0,
+        "label": "kiwi"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp chia seeds"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp cacao nibs"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare toppings",
+        "text": "Peel and slice the kiwi. Measure the chia and cacao nibs."
+      },
+      {
+        "title": "Blend the berries",
+        "text": "Blend frozen fruit, protein and almond milk until thick and smooth."
+      },
+      {
+        "title": "Top the bowl",
+        "text": "Spoon the smoothie into a bowl. Arrange kiwi slices on top and sprinkle with chia and cacao."
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "No-Bake Almond Butter Energy Bites",
+    "description": "Rolled whole oats, flaxseed meal, raw almond butter, and dark cacao chips rolled into bite-sized energy spheres.",
+    "image": "/image/nobake.jpg",
+    "mealType": "Snacks & Desserts",
+    "time": 10,
+    "difficulty": "Easy",
+    "calories": 180,
+    "protein": 8,
+    "carbs": 16,
+    "fats": 10,
+    "tags": "Dairy-Free, Gluten-Free",
+    "type": "recipe",
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 1,
+    "tip": "If the mixture feels dry, add a few drops of water before rolling.",
+    "items": [
+      {
+        "quantity": 0.25,
+        "label": "cup gluten-free rolled oats"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tbsp almond butter"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp ground flaxseed"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp dairy-free dark chocolate chips"
+      },
+      {
+        "quantity": 1.0,
+        "label": "tsp maple syrup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mix dry ingredients",
+        "text": "Combine oats, ground flaxseed and chocolate chips."
+      },
+      {
+        "title": "Bind the dough",
+        "text": "Stir in almond butter and maple syrup until the mixture holds together when pinched."
+      },
+      {
+        "title": "Roll into bites",
+        "text": "Use damp hands to roll into small balls. Serve or refrigerate in a covered container."
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Matcha Green Tea Protein Frappé",
+    "description": "Ceremonial-grade matcha blended with chilled unsweetened almond milk, Madagascar vanilla whey, and crushed ice.",
+    "image": "/image/matcha.jpg",
+    "mealType": "Snacks & Desserts",
+    "time": 5,
+    "difficulty": "Easy",
+    "calories": 210,
+    "protein": 20,
+    "carbs": 12,
+    "fats": 6,
+    "tags": "High Protein, Low Carb",
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 1,
+    "ingredients": [
+      "1 tsp matcha green tea powder",
+      "1 cup chilled unsweetened almond milk",
+      "1 scoop vanilla whey protein powder",
+      "1 cup ice",
+      "2 tbsp warm water"
+    ],
+    "instructions": [
+      "Whisk the matcha powder with the warm water until smooth.",
+      "Add the prepared matcha, almond milk, protein powder, and ice to a blender.",
+      "Blend until smooth and frothy, then pour into a glass and serve immediately."
+    ],
+    "type": "recipe",
+    "tip": "Sift the matcha first to avoid green clumps in the finished drink.",
+    "items": [
+      {
+        "quantity": 1.0,
+        "label": "tsp matcha green tea powder"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup chilled unsweetened almond milk"
+      },
+      {
+        "quantity": 1.0,
+        "label": "scoop vanilla whey protein powder"
+      },
+      {
+        "quantity": 1.0,
+        "label": "cup ice"
+      },
+      {
+        "quantity": 2.0,
+        "label": "tbsp warm water"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Whisk the matcha",
+        "text": "Whisk the matcha powder with the warm water until smooth."
+      },
+      {
+        "title": "Fill the blender",
+        "text": "Add the prepared matcha, almond milk, protein powder, and ice to a blender."
+      },
+      {
+        "title": "Blend and serve",
+        "text": "Blend until smooth and frothy, then pour into a glass and serve immediately."
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "recordType": "food",
+    "category": "Fruits",
+    "name": "Wild Berries",
+    "description": "Wild blueberries, blackberries & red raspberries.",
+    "image": "/image/wildberries.jpg",
+    "alt": "A bowl of wild berries",
+    "season": "Summer Peak",
+    "giLabel": "Low GI (25)",
+    "nutrients": [
+      "Anthocyanins",
+      "Vitamin C",
+      "5.3 g Fiber"
+    ],
+    "benefit": "Brain & Cellular Defense",
+    "tags": "wild berries blueberries blackberries raspberries vitamin c fiber",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "antioxidant"
+    ],
+    "icon": "arrow_forward"
+  },
+  {
+    "id": "14",
+    "recordType": "food",
+    "category": "Fruits",
+    "name": "Citrus Medley",
+    "description": "Ruby red grapefruit, Cara Cara oranges & Meyer lemons.",
+    "image": "/image/citrusmedley.jpg",
+    "alt": "Citrus medley",
+    "season": "Winter / Spring",
+    "giLabel": "Low GI (33)",
+    "nutrients": [
+      "Bioflavonoids",
+      "High Vitamin C",
+      "Hesperidin"
+    ],
+    "benefit": "Collagen & Iron Uptake",
+    "tags": "citrus medley grapefruit oranges lemons bioflavonoids vitamin c hesperidin",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "immune"
+    ],
+    "icon": "arrow_forward"
+  },
+  {
+    "id": "15",
+    "recordType": "food",
+    "category": "Fruits",
+    "name": "Papaya & Golden Kiwi",
+    "description": "Enzyme-dense tropical fruits for gut health.",
+    "image": "/image/papaya.jpg",
+    "alt": "Papaya & Golden Kiwi",
+    "season": "Year-Round",
+    "giLabel": "Med GI (50)",
+    "nutrients": [
+      "Papain Enzyme",
+      "Folate",
+      "Potassium"
+    ],
+    "benefit": "Digestion & Recovery",
+    "tags": "papaya golden kiwi papain enzyme folate potassium",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "enzymes"
+    ],
+    "icon": "arrow_forward"
+  },
+  {
+    "id": "16",
+    "recordType": "food",
+    "category": "Fruits",
+    "name": "Heritage Apples & Pears",
+    "description": "Crisp unpeeled fruit high in soluble pectin.",
+    "image": "/image/apples&pears.jpg",
+    "alt": "Apples and pears",
+    "season": "Autumn Peak",
+    "giLabel": "Low GI (36)",
+    "nutrients": [
+      "Pectin Fiber",
+      "Quercetin",
+      "Boron"
+    ],
+    "benefit": "Microbiome Prebiotic",
+    "tags": "heritage apples pears pectin fiber quercetin boron",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "prebiotic"
+    ],
+    "icon": "arrow_forward"
+  },
+  {
+    "category": "Vegetables",
+    "name": "Dark Leafy Greens",
+    "description": "Lacinato kale, baby spinach, and Swiss chard.",
+    "season": "Year-Round",
+    "giLabel": "3.8g Fiber/Cup",
+    "nutrients": [
+      "Vitamin K1",
+      "Lutein",
+      "Magnesium"
+    ],
+    "benefit": "Lightly sauté with EVOO or lemon to unlock fat-soluble vitamin absorption.",
+    "image": "/image/greens.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi"
+    ]
+  },
+  {
+    "category": "Vegetables",
+    "name": "Cruciferous Trio",
+    "description": "Broccoli crowns, Brussels sprouts & Romanesco.",
+    "season": "Autumn / Winter",
+    "giLabel": "4.1g Fiber/Cup",
+    "nutrients": [
+      "Sulforaphane",
+      "Indole-3-Carbinol",
+      "Calcium"
+    ],
+    "benefit": "Chop and let rest 10 minutes prior to cooking to maximize sulforaphane synthesis.",
+    "image": "/image/trio.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi"
+    ]
+  },
+  {
+    "category": "Vegetables",
+    "name": "Colorful Peppers",
+    "description": "Thick-walled bell peppers & roasted root varieties.",
+    "season": "Summer / Fall",
+    "giLabel": "Low GI (15)",
+    "nutrients": [
+      "Capsanthin",
+      "Beta-Carotene",
+      "B6 Complex"
+    ],
+    "benefit": "Enjoy raw for peak Vitamin C; roast lightly for enhanced lycopene absorption.",
+    "image": "/image/peppers.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "antioxidant"
+    ]
+  },
+  {
+    "category": "Vegetables",
+    "name": "Asparagus & Zucchini",
+    "description": "Natural diuretic botanicals high in glutathione.",
+    "season": "Spring Peak",
+    "giLabel": "Low GI (15)",
+    "nutrients": [
+      "Glutathione",
+      "Folate",
+      "Copper"
+    ],
+    "benefit": "Flash grill or steam for 3-4 minutes to keep crisp tender snap.",
+    "image": "/image/asparagus.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi"
+    ]
+  },
+  {
+    "category": "Proteins",
+    "name": "Wild Alaskan Salmon",
+    "description": "Rich in EPA/DHA marine lipids and pure bioavailable protein.",
+    "season": "Wild Caught",
+    "giLabel": "25g Protein / 100g",
+    "nutrients": [
+      "Astaxanthin",
+      "Vitamin D3",
+      "B12 Cobalamin"
+    ],
+    "benefit": "Cook: Pan-sear skin side 4 min",
+    "image": "/image/alaskan.jpg",
+    "type": "food",
+    "filters": [
+      "high-protein",
+      "omega-rich"
+    ],
+    "icon": "skillet"
+  },
+  {
+    "category": "Proteins",
+    "name": "Pasture Chicken Breast",
+    "description": "Ultra-lean protein foundation with minimal saturated fat.",
+    "season": "Pasture-Raised",
+    "giLabel": "31g Protein / 100g",
+    "nutrients": [
+      "High Leucine",
+      "Niacin (B3)",
+      "Selenium"
+    ],
+    "benefit": "Cook: Sous-vide or bake at 375°F",
+    "image": "/image/chicken.jpg",
+    "type": "food",
+    "filters": [
+      "high-protein"
+    ],
+    "icon": "oven_gen"
+  },
+  {
+    "category": "Proteins",
+    "name": "Sprouted Tempeh & Tofu",
+    "description": "Whole fermented soybean matrices with complete aminos.",
+    "season": "Fermented",
+    "giLabel": "19g Protein / 100g",
+    "nutrients": [
+      "Probiotics",
+      "Isoflavones",
+      "Plant Iron"
+    ],
+    "benefit": "Cook: Air-fry 12 min at 400°F",
+    "image": "/image/tofu.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "high-protein"
+    ],
+    "icon": "air"
+  },
+  {
+    "category": "Proteins",
+    "name": "Eggs & Greek Yogurt",
+    "description": "Choline-packed yolks paired with slow-digesting casein.",
+    "season": "Cultured Dairy",
+    "giLabel": "17g Protein / Cup",
+    "nutrients": [
+      "Choline",
+      "L-Glutamine",
+      "Live Cultures"
+    ],
+    "benefit": "Cook: 6.5-min soft boil",
+    "image": "/image/eggs.jpg",
+    "type": "food",
+    "filters": [
+      "high-protein"
+    ],
+    "icon": "timer"
+  },
+  {
+    "category": "Grains",
+    "name": "Steel-Cut Oats",
+    "description": "Unrefined groats rich in cholesterol-binding beta-glucan.",
+    "season": "Satiety: 88/100",
+    "giLabel": "Low GI (42)",
+    "nutrients": [
+      "Beta-Glucan",
+      "Thiamine (B1)",
+      "8g Fiber"
+    ],
+    "benefit": "Cardiovascular health marker",
+    "image": "/image/oats.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "fiber"
+    ],
+    "icon": "favorite"
+  },
+  {
+    "category": "Grains",
+    "name": "Tri-Color Quinoa",
+    "description": "Gluten-free Andean pseudograin with all 9 essential amino acids.",
+    "season": "Satiety: 82/100",
+    "giLabel": "Low GI (53)",
+    "nutrients": [
+      "Complete Protein",
+      "Iron",
+      "Manganese"
+    ],
+    "benefit": "Pre-workout fuel index",
+    "image": "/image/quinoa.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "high-protein",
+      "low-gi"
+    ],
+    "icon": "bolt"
+  },
+  {
+    "category": "Grains",
+    "name": "Brown Basmati Rice",
+    "description": "Aromatic long grain maintaining bran coating and germ layer.",
+    "season": "Satiety: 76/100",
+    "giLabel": "Low GI (50)",
+    "nutrients": [
+      "Resistant Starch",
+      "Magnesium",
+      "Phosphorus"
+    ],
+    "benefit": "Glycogen replenishing",
+    "image": "/image/rice.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi"
+    ],
+    "icon": "battery_charging_full"
+  },
+  {
+    "category": "Grains",
+    "name": "Sprouted Farro & Barley",
+    "description": "Ancient grains engineered by nature with unmatched chew and fiber density.",
+    "season": "Satiety: 91/100",
+    "giLabel": "Low GI (28)",
+    "nutrients": [
+      "Lignans",
+      "Zinc",
+      "11g Fiber"
+    ],
+    "benefit": "Microbiome fuel source",
+    "image": "/image/barley.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "fiber"
+    ],
+    "icon": "grain"
+  },
+  {
+    "category": "Fats",
+    "name": "Extra Virgin Olive Oil",
+    "description": "High-polyphenol unrefined liquid gold rich in Oleic acid (Omega-9).",
+    "season": "First Cold-Press",
+    "giLabel": "Smoke Pt: 405°F",
+    "nutrients": [
+      "Oleocanthal",
+      "Vitamin E",
+      "73% Monounsaturated"
+    ],
+    "benefit": "Best for salads & medium sauté",
+    "image": "/image/oil.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "omega-rich"
+    ],
+    "icon": "eco"
+  },
+  {
+    "category": "Fats",
+    "name": "Raw Walnuts & Almonds",
+    "description": "High ALA plant omega-3s supporting neuro-cognition and vascular elasticity.",
+    "season": "Raw & Unsalted",
+    "giLabel": "2.5g ALA / 28g",
+    "nutrients": [
+      "Alpha-Linolenic Acid",
+      "Biotin",
+      "Magnesium"
+    ],
+    "benefit": "Daily optimal: 1 closed handful",
+    "image": "/image/almonds.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "omega-rich"
+    ],
+    "icon": "psychology"
+  },
+  {
+    "category": "Fats",
+    "name": "Chia & Flax Seeds",
+    "description": "Hydrophilic gel-forming mucilage fiber with dense Omega-3 ALA content.",
+    "season": "Super Seeds",
+    "giLabel": "10g Fiber / 2 tbsp",
+    "nutrients": [
+      "Mucilage Fiber",
+      "Lignans",
+      "Phosphorus"
+    ],
+    "benefit": "Use ground for max nutrient release",
+    "image": "/image/seeds.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "omega-rich",
+      "fiber"
+    ],
+    "icon": "water_drop"
+  },
+  {
+    "category": "Fats",
+    "name": "Fresh Hass Avocado",
+    "description": "Loaded with monounsaturated oleic acid and more potassium than a banana.",
+    "season": "Whole Wholefood Fat",
+    "giLabel": "Low GI (10)",
+    "nutrients": [
+      "Oleic Acid",
+      "Potassium",
+      "Lutein"
+    ],
+    "benefit": "Enhances carotenoid absorption 4x",
+    "image": "/image/avocado.jpg",
+    "type": "food",
+    "filters": [
+      "plant-based",
+      "low-gi",
+      "omega-rich"
+    ],
+    "icon": "energy_savings_leaf"
+  }
+]
