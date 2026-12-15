@@ -52,5 +52,8 @@ export type Recipe = {
 
 export type Favorites = { saved: string[]; toggleSaved: (id: string) => void }
 
-export type Activity = { planned: string[]; logged: string[]; completed: string[] }
-export type ActivityProps = { activity: Activity; toggle: (list: keyof Activity, id: string) => void }
+export type Activity = { logged: string[]; completed: string[] }
+export type ActivityProps = {
+  activity: Activity & { planned: string[] }
+  toggle: (list: keyof Activity, id: string) => void
+}

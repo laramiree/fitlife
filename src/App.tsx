@@ -9,11 +9,17 @@ import RecipeDetails from './food/pages/RecipeDetails'
 import Home from './lama/pages/Home'
 import About from './lama/pages/About'
 import Contact from './lama/pages/Contact'
+import MealPlanner from './nutrition/pages/MealPlanner'
+import NutritionGuide from './nutrition/pages/NutritionGuide'
+import HealthyDrinks from './nutrition/pages/HealthyDrinks'
+import usePlannerSession from './nutrition/hooks/usePlannerSession'
+import './nutrition/nutrition.css'
 import './lama/styles.css'
 import './food/food.css'
 
 function App() {
-  const { saved, toggleSaved, activity, toggle } = useRecipeActivity()
+  const session = usePlannerSession()
+  const { saved, toggleSaved, activity, toggle } = useRecipeActivity(session.planned)
   return (
     <BrowserRouter>
       <ScrollToTop />
@@ -24,6 +30,9 @@ function App() {
           <Route path="/about" element={<Navigate to={paths.about} replace />} />
           <Route path={paths.contact} element={<Contact />} />
           <Route path="/food" element={<Navigate to={paths.food} replace />} />
+          <Route path={paths.planner} element={<MealPlanner session={session} />} />
+          <Route path={paths.guide} element={<NutritionGuide onTargets={session.setTargets} />} />
+          <Route path={paths.drinks} element={<HealthyDrinks />} />
           <Route path={paths.food} element={<HealthyFood />} />
           <Route path={paths.recipes} element={<HealthyRecipes saved={saved} toggleSaved={toggleSaved} />} />
           <Route

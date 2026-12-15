@@ -1,6 +1,6 @@
 import Icon from '../../components/ui/Icon'
 import { paths } from '../../components/layout/navigation'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import type { Recipe, ActivityProps } from '../types/catalog'
 
 export default function RecipeActions({
@@ -9,8 +9,10 @@ export default function RecipeActions({
   saved,
   toggleSaved,
   activity,
-  toggle,
-}: { recipe: Recipe; recipes: Recipe[]; saved: boolean; toggleSaved: (id: string) => void } & ActivityProps) {
+}: { recipe: Recipe; recipes: Recipe[]; saved: boolean; toggleSaved: (id: string) => void } & {
+  activity: ActivityProps['activity']
+}) {
+  const navigate = useNavigate()
   const planned = activity.planned.includes(recipe.id)
   const plan = recipes
     .filter((item) => activity.planned.includes(item.id))
@@ -64,9 +66,9 @@ export default function RecipeActions({
           <button
             className="group flex items-center gap-space-xs bg-surface-container-lowest hover:bg-surface-container-low text-inverse-surface text-label-lg px-space-md py-space-sm rounded-full shadow-xs transition-all active:scale-95 aria-pressed:bg-primary/15"
             type="button"
-            aria-label={planned ? 'Remove from Meal Planner' : 'Add to Meal Planner'}
+            aria-label={planned ? 'Manage in Meal Planner' : 'Add to Meal Planner'}
             aria-pressed={planned}
-            onClick={() => toggle('planned', recipe.id)}
+            onClick={() => navigate(paths.planner, { state: { recipe } })}
           >
             <Icon name="calendar_today" className="text-[20px]! text-primary" />
             <span className="hidden sm:inline">

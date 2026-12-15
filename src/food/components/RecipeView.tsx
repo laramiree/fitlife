@@ -29,7 +29,6 @@ export default function RecipeView({
         saved={saved.includes(recipe.id)}
         toggleSaved={toggleSaved}
         activity={activity}
-        toggle={toggle}
       />
       <RecipeHeader recipe={recipe} portions={portions} setPortions={setPortions} />
       <RecipeNutrition
