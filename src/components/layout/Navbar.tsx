@@ -41,7 +41,10 @@ export default function Navbar() {
       <NavLink
         key={item.to}
         to={item.to}
-        end
+        end={
+          item.to !== paths.recipes &&
+          !(item.to === paths.fitness && pathname.startsWith(paths.fitness + '/workouts/'))
+        }
         onClick={close}
         className={({ isActive }) =>
           'px-3 py-2 text-sm rounded-xl transition-colors ' +

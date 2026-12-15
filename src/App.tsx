@@ -6,6 +6,10 @@ import { paths } from './components/layout/navigation'
 import HealthyFood from './food/pages/HealthyFood'
 import HealthyRecipes from './food/pages/HealthyRecipes'
 import RecipeDetails from './food/pages/RecipeDetails'
+import Home from './lama/pages/Home'
+import About from './lama/pages/About'
+import Contact from './lama/pages/Contact'
+import './lama/styles.css'
 import './food/food.css'
 
 function App() {
@@ -15,7 +19,10 @@ function App() {
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>
-          <Route path={paths.home} element={<Navigate to={paths.food} replace />} />
+          <Route path={paths.home} element={<Home saved={saved} toggleSaved={toggleSaved} />} />
+          <Route path={paths.about} element={<About />} />
+          <Route path="/about" element={<Navigate to={paths.about} replace />} />
+          <Route path={paths.contact} element={<Contact />} />
           <Route path="/food" element={<Navigate to={paths.food} replace />} />
           <Route path={paths.food} element={<HealthyFood />} />
           <Route path={paths.recipes} element={<HealthyRecipes saved={saved} toggleSaved={toggleSaved} />} />
@@ -29,9 +36,9 @@ function App() {
             path="*"
             element={
               <div className="p-10 text-center">
-                <h1 className="text-headline-md">This page is unavailable in this version of FitLife.</h1>
-                <Link className="text-primary underline" to={paths.food}>
-                  Back to Healthy Food
+                <h1 className="text-headline-md">Page not found</h1>
+                <Link className="text-primary underline" to={paths.home}>
+                  Back to Home
                 </Link>
               </div>
             }

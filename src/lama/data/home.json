@@ -1,0 +1,109 @@
+[
+  {
+    "type": "homeRecipe",
+    "name": "Mediterranean Salmon Quinoa Bowl",
+    "tag": "High Protein • Gluten-Free",
+    "minutes": 20,
+    "image": "salmon",
+    "description": "Rich in Omega-3 fatty acids with a balanced amino profile, accompanied by fresh greens and zesty dressing.",
+    "calories": "520 kcal",
+    "protein": "42g Protein",
+    "extra": "18g Fat",
+    "ingredients": [
+      "Cooked salmon",
+      "Cooked quinoa",
+      "Avocado",
+      "Asparagus",
+      "Cherry tomatoes",
+      "Lemon and olive oil"
+    ],
+    "instructions": "Spoon the quinoa into a bowl. Add the salmon, sliced avocado, steamed asparagus and tomatoes. Finish with lemon juice and olive oil."
+  },
+  {
+    "type": "homeRecipe",
+    "name": "Superfood Berry Protein Smoothie Bowl",
+    "tag": "Energy Boost • Vegetarian",
+    "minutes": 10,
+    "image": "berry",
+    "description": "Antioxidant-packed blend engineered for swift post-workout glycogen recovery and long-lasting energy.",
+    "calories": "340 kcal",
+    "protein": "28g Protein",
+    "extra": "8g Fiber",
+    "ingredients": [
+      "Frozen mixed berries",
+      "Greek yogurt",
+      "Protein powder",
+      "Chia seeds",
+      "Kiwi",
+      "Coconut flakes"
+    ],
+    "instructions": "Blend the berries, yogurt and protein powder until thick. Pour into a bowl and top with sliced kiwi, chia seeds and coconut flakes."
+  },
+  {
+    "type": "homeRecipe",
+    "name": "Grilled Lemon Herb Chicken & Greens",
+    "tag": "Low Carb • Clean Eating",
+    "minutes": 25,
+    "image": "chicken",
+    "description": "High-satiety lean poultry accompanied by micronutrient-dense roasted brassica vegetables.",
+    "calories": "460 kcal",
+    "protein": "48g Protein",
+    "extra": "12g Carbs",
+    "ingredients": [
+      "Cooked grilled chicken",
+      "Broccolini",
+      "Zucchini",
+      "Bell peppers",
+      "Lemon",
+      "Olive oil and herbs"
+    ],
+    "instructions": "Roast the vegetables with olive oil and herbs. Slice the grilled chicken over the vegetables and finish with fresh lemon."
+  },
+  {
+    "type": "homeProgram",
+    "name": "Beginner Fitness Foundation",
+    "tag": "Beginner Friendly",
+    "weeks": 4,
+    "description": "Build functional strength, master movement patterns, and solidify weekly exercise adherence.",
+    "focus": "Form & Full Body Stability",
+    "frequency": "3 Sessions / Week",
+    "equipment": "Dumbbells or Bodyweight",
+    "sessions": [
+      "Full body basics",
+      "Balance and mobility",
+      "Full body circuit"
+    ]
+  },
+  {
+    "type": "homeProgram",
+    "name": "Hypertrophy & Strength Builder",
+    "tag": "Strength Training",
+    "weeks": 8,
+    "description": "Targeted progressive overload protocols designed to stimulate dense muscular development and force production.",
+    "focus": "Compound Lifts & Hypertrophy",
+    "frequency": "4 Sessions / Week",
+    "equipment": "Barbell, Dumbbells, Bench",
+    "sessions": [
+      "Upper body strength",
+      "Lower body strength",
+      "Upper body volume",
+      "Lower body volume"
+    ]
+  },
+  {
+    "type": "homeProgram",
+    "name": "High-Burn Home HIIT & Mobility",
+    "tag": "Home Workout",
+    "weeks": 6,
+    "description": "Maximize caloric expenditure, elevate VO2 capacity, and loosen tight joints with zero gym commute required.",
+    "focus": "Caloric Burn & Mobility Flow",
+    "frequency": "4 Sessions / Week (25 min)",
+    "equipment": "Zero Equipment Required",
+    "sessions": [
+      "Bodyweight intervals",
+      "Mobility flow",
+      "Low-impact cardio",
+      "Core and stretching"
+    ]
+  }
+]
