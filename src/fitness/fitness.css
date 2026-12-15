@@ -1,0 +1,51 @@
+main:has(> .fitness) {
+  border-inline: 1px solid #e5e4e7;
+}
+
+@layer base {
+  .fitness {
+    font:
+      1rem/1.5 'Plus Jakarta Sans',
+      sans-serif;
+    letter-spacing: normal;
+    text-align: left;
+    color-scheme: light;
+  }
+
+  .fitness button {
+    cursor: pointer;
+  }
+  .fitness .material-symbols-outlined {
+    flex-shrink: 0;
+  }
+  .fitness dialog {
+    margin: auto;
+  }
+  .fitness dialog::backdrop {
+    background: rgb(11 28 48 / 55%);
+  }
+  .fitness input,
+  .fitness select {
+    background: white;
+    width: 100%;
+    border: 1px solid #bccbb9;
+    padding: 0.65rem;
+    border-radius: 0.75rem;
+  }
+}
+@media print {
+  body:has(.fitness) :is(header, footer) {
+    display: none !important;
+  }
+  main:has(.fitness) {
+    padding-top: 0;
+  }
+
+  .fitness button,
+  .fitness a {
+    display: none !important;
+  }
+  .fitness article {
+    break-inside: avoid;
+  }
+}

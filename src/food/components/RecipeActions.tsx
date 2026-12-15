@@ -5,11 +5,18 @@ import type { Recipe, ActivityProps } from '../types/catalog'
 
 export default function RecipeActions({
   recipe,
+  portions,
   recipes,
   saved,
   toggleSaved,
   activity,
-}: { recipe: Recipe; recipes: Recipe[]; saved: boolean; toggleSaved: (id: string) => void } & {
+}: {
+  recipe: Recipe
+  portions: number
+  recipes: Recipe[]
+  saved: boolean
+  toggleSaved: (id: string) => void
+} & {
   activity: ActivityProps['activity']
 }) {
   const navigate = useNavigate()
@@ -68,7 +75,7 @@ export default function RecipeActions({
             type="button"
             aria-label={planned ? 'Manage in Meal Planner' : 'Add to Meal Planner'}
             aria-pressed={planned}
-            onClick={() => navigate(paths.planner, { state: { recipe } })}
+            onClick={() => navigate(paths.planner, { state: { recipe, portions } })}
           >
             <Icon name="calendar_today" className="text-[20px]! text-primary" />
             <span className="hidden sm:inline">

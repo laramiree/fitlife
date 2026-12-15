@@ -1,13 +1,8 @@
+import { getRows } from '../../api'
 import type { Nutrition } from '../types/nutrition'
 
-const url = 'https://6b1c528e7373e3cd83ec9c78.mockapi.io/workouts'
-
 export async function getNutrition(type: Nutrition['type']): Promise<Nutrition | null> {
-  const response = await fetch(url + '?type=' + type)
-  if (response.status === 404) return null
-  if (!response.ok) throw new Error('HTTP error ' + response.status)
-  const items: Nutrition[] = await response.json()
-  if (!Array.isArray(items)) throw new Error('Invalid nutrition data')
+  const items: Nutrition[] = await getRows('workouts', type)
   const item = items.find((row) => row.type === type)
   if (!item) return null
 

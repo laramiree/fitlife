@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import useRecipeActivity from './food/hooks/useRecipeActivity'
 import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/layout/Layout'
@@ -13,11 +14,16 @@ import MealPlanner from './nutrition/pages/MealPlanner'
 import NutritionGuide from './nutrition/pages/NutritionGuide'
 import HealthyDrinks from './nutrition/pages/HealthyDrinks'
 import usePlannerSession from './nutrition/hooks/usePlannerSession'
+import FitnessExercises from './fitness/pages/FitnessExercises'
+import WorkoutPlans from './fitness/pages/WorkoutPlans'
+import WorkoutDetails from './fitness/pages/WorkoutDetails'
+import './fitness/fitness.css'
 import './nutrition/nutrition.css'
 import './lama/styles.css'
 import './food/food.css'
 
 function App() {
+  const [bookmarks, setBookmarks] = useState<string[]>([])
   const session = usePlannerSession()
   const { saved, toggleSaved, activity, toggle } = useRecipeActivity(session.planned)
   return (
@@ -33,6 +39,12 @@ function App() {
           <Route path={paths.planner} element={<MealPlanner session={session} />} />
           <Route path={paths.guide} element={<NutritionGuide onTargets={session.setTargets} />} />
           <Route path={paths.drinks} element={<HealthyDrinks />} />
+          <Route path={paths.fitness} element={<FitnessExercises />} />
+          <Route path={paths.plans} element={<WorkoutPlans />} />
+          <Route
+            path={paths.fitness + '/workouts/:id'}
+            element={<WorkoutDetails bookmarks={bookmarks} setBookmarks={setBookmarks} />}
+          />
           <Route path={paths.food} element={<HealthyFood />} />
           <Route path={paths.recipes} element={<HealthyRecipes saved={saved} toggleSaved={toggleSaved} />} />
           <Route

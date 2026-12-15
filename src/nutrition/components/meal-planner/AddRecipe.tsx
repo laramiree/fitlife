@@ -4,6 +4,7 @@ import type { Drink, Meal, PlannerDay, Slot } from '../../types/nutrition'
 import Dialog from '../Dialog'
 
 type Props = {
+  portions?: number
   recipe?: Recipe
   drink?: Drink
   days: PlannerDay[]
@@ -59,6 +60,7 @@ function drinkMeal(drink: Drink, slot: number): Meal {
 
 export default function AddRecipe({
   recipe,
+  portions = 1,
   drink,
   days,
   selected,
@@ -70,7 +72,7 @@ export default function AddRecipe({
 }: Props) {
   const initialSlot = slots.findIndex((slot) => slot.id === recipe?.mealType.toLowerCase())
   const [slot, setSlot] = useState(initialSlot < 0 ? 3 : initialSlot)
-  const [servings, setServings] = useState(1)
+  const [servings, setServings] = useState(portions)
   if (!recipe && !drink) return null
   const meal = recipe ? recipeMeal(recipe, servings, slot) : drinkMeal(drink!, slot)
   const duplicate = meals.some(

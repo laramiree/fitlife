@@ -1,13 +1,8 @@
+import { getRows } from '../../api'
 import type { Program, Recipe } from '../types/home'
 
-const url = 'https://6b1c528e7373e3cd83ec9c78.mockapi.io/workouts'
-
 export async function getHome() {
-  const response = await fetch(url + '?type=home')
-  if (response.status === 404) return { recipes: [], programs: [] }
-  if (!response.ok) throw new Error('HTTP error ' + response.status)
-  const items: (Recipe | Program)[] = await response.json()
-  if (!Array.isArray(items)) throw new Error('Invalid home data')
+  const items: (Recipe | Program)[] = await getRows('workouts', 'home')
   const recipes = items.filter((item) => item.type === 'homeRecipe')
   const programs = items.filter((item) => item.type === 'homeProgram')
   for (const recipe of recipes) {

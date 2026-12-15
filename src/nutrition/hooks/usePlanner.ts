@@ -52,13 +52,16 @@ export default function usePlanner(plan: Planner, targets: Macros, session: Plan
     const entries = [...day.entries]
     entries[index] = { meal, logged: false }
     entries.sort((a, b) => a.meal.slot - b.meal.slot)
+    updateMeals(entries)
+  }
+  function updateMeals(entries: Day['entries']) {
     const checked = day.checked.filter((name) =>
       entries.some((entry) => entry.meal.ingredients.some((ingredient) => ingredient.name === name)),
     )
     updateDay({ checked, entries })
   }
   function removeMeal(index: number) {
-    updateDay({ checked: [], entries: day.entries.filter((_, i) => i !== index) })
+    updateMeals(day.entries.filter((_, i) => i !== index))
   }
   function replaceWeek(menu: Meal[][]) {
     const next = { ...changes }

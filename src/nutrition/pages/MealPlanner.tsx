@@ -43,6 +43,7 @@ function Schedule({ plan, session }: { plan: Planner; session: PlannerSession })
       <title>Meal Planner | FitLife</title>
       {(state?.recipe || state?.drink) && (
         <AddRecipe
+          portions={state.portions}
           recipe={state.recipe}
           drink={state.drink}
           days={days}

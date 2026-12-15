@@ -17,8 +17,8 @@ function DrinksCta() {
             Pair Your Drinks with FitLife Meal Plans
           </h2>
           <p className="text-body-md text-secondary-fixed-dim max-w-xl">
-            Beverages perform best when synchronized with whole food nutrition. Add a drink to your weekly
-            meal planner to include its ingredients, calories and macros.
+            Beverages perform best when synchronized with whole food nutrition. Add a drink from its recipe
+            card to your weekly FitLife meal planner to include its ingredients, calories and macros.
           </p>
         </div>
 
@@ -31,7 +31,7 @@ function DrinksCta() {
             <Icon name="calendar_month" className="text-[20px]!" />
             Open Weekly Meal Planner
           </Link>
-          <span className="text-secondary-fixed-dim text-label-md">Add a drink from its recipe card</span>
+          <span className="text-secondary-fixed-dim text-label-md">Review your meals and daily targets</span>
         </div>
       </div>
     </div>

@@ -25,6 +25,7 @@ export default function RecipeView({
       <title>{(recipe.title || recipe.name) + ' | FitLife'}</title>
       <RecipeActions
         recipe={recipe}
+        portions={portions}
         recipes={recipes}
         saved={saved.includes(recipe.id)}
         toggleSaved={toggleSaved}
