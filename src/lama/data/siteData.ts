@@ -1,112 +1,72 @@
 export const goals = [
   {
-    title: "Lose weight",
-    icon: "01",
-    text: "Build balanced eating habits and make movement part of your day.",
+    title: 'Lose Weight',
+    icon: 'scale',
+    text: 'Sustainable fat loss with calorie-smart chef recipes, metabolic conditioning, and gentle habit shifts.',
+    badge: 'Avg -8 lbs in 30 days',
+    corner: 'bg-primary-container/5 group-hover:bg-primary-container/15',
+    color: 'bg-primary-container/15 text-primary',
+    dot: 'bg-primary-container',
+    label: 'text-primary',
+    target: '#recipes',
   },
   {
-    title: "Build muscle",
-    icon: "02",
-    text: "Work on your strength with regular training and enough recovery.",
+    title: 'Build Muscle',
+    icon: 'fitness_center',
+    text: 'Hypertrophy-focused training splits with precision macro breakdowns and progressive overload analytics.',
+    badge: 'Progressive Overload Log',
+    corner: 'bg-tertiary-container/5 group-hover:bg-tertiary-container/15',
+    color: 'bg-tertiary-fixed text-tertiary',
+    dot: 'bg-tertiary-container',
+    label: 'text-tertiary',
+    target: '#programs',
   },
   {
-    title: "Improve fitness",
-    icon: "03",
-    text: "Find enjoyable ways to move and gradually build your stamina.",
+    title: 'Improve Fitness',
+    icon: 'monitor_heart',
+    text: 'Boost your VO2 max, cardiovascular stamina, and everyday agility with dynamic functional movement.',
+    badge: '+35% Stamina Increase',
+    corner: 'bg-secondary-container/20 group-hover:bg-secondary-container/40',
+    color: 'bg-secondary-container text-secondary',
+    dot: 'bg-secondary',
+    label: 'text-on-surface-variant',
+    target: '#programs',
   },
   {
-    title: "Stay healthy",
-    icon: "04",
-    text: "Make time for good food, better sleep, and everyday activity.",
+    title: 'Stay Healthy',
+    icon: 'spa',
+    text: 'Mindful nutrition, daily mobility routines, hydration tracking, and holistic stress-reduction rituals.',
+    badge: 'Holistic Wellness Score',
+    corner: 'bg-primary-fixed/20 group-hover:bg-primary-fixed/40',
+    color: 'bg-primary-fixed-dim/30 text-primary',
+    dot: 'bg-primary',
+    label: 'text-primary',
+    target: '#tracker',
   },
-];
-
-export const programs = [
+]
+export const steps = [
   {
-    name: "Beginner fitness foundation",
-    tag: "Beginner friendly",
-    weeks: "4 weeks",
-    frequency: "3 sessions / week",
-    equipment: "Bodyweight",
-    text: "A gentle introduction to a regular movement routine.",
-    details:
-      "Try a comfortable walk, chair squats, and wall push-ups. Begin with short sessions, rest between training days, and adjust to your ability.",
-  },
-  {
-    name: "Strength & muscle builder",
-    tag: "Strength training",
-    weeks: "8 weeks",
-    frequency: "3 sessions / week",
-    equipment: "Dumbbells",
-    text: "Simple strength exercises with time to rest and recover.",
-    details:
-      "Practice squats, rows, and presses with a comfortable weight. Focus on technique, leave rest days between sessions, and ask a trainer for help with unfamiliar movements.",
+    number: '01',
+    icon: 'tune',
+    title: 'Choose Your Fitness Goal',
+    text: 'Define your starting point, dietary preferences, available equipment, and target timeframe in under 2 minutes through our intuitive onboarding.',
+    badgeIcon: 'timer',
+    badge: 'Fast 2-Min Assessment',
   },
   {
-    name: "Home movement & mobility",
-    tag: "Move anywhere",
-    weeks: "4 weeks",
-    frequency: "4 sessions / week",
-    equipment: "Exercise mat",
-    text: "Short movement breaks that fit around a busy schedule.",
-    details:
-      "Combine an easy walk with gentle shoulder circles, standing stretches, and comfortable mobility exercises. Keep movements controlled and stop if an exercise hurts.",
-  },
-];
-
-export const pillars = [
-  {
-    icon: "01",
-    title: "Balanced nutrition",
-    text: "Simple meal ideas with a variety of foods and ingredients you enjoy.",
+    number: '02',
+    icon: 'skateboarding',
+    title: 'Explore Workouts & Meals',
+    text: 'Unlock weekly personalized meal plans with auto-generated grocery lists and adaptive video-guided training sessions adjusted for your equipment.',
+    badgeIcon: 'auto_awesome',
+    badge: 'AI-Tailored Weekly Schedule',
   },
   {
-    icon: "02",
-    title: "Everyday movement",
-    text: "Approachable activities at home, outdoors, or in the gym.",
+    number: '03',
+    icon: 'trending_up',
+    title: 'Track Your Progress',
+    text: 'Log daily milestones, monitor biometric trends on high-contrast charts, celebrate streak records, and level up together with our supportive community.',
+    badgeIcon: 'verified',
+    badge: 'Measurable Weekly Gains',
   },
-  {
-    icon: "03",
-    title: "Small, steady habits",
-    text: "Track a few daily actions and notice your own progress over time.",
-  },
-  {
-    icon: "04",
-    title: "A supportive mindset",
-    text: "Set realistic goals and give yourself room to learn and start again.",
-  },
-];
-
-export const team = [
-  {
-    name: "Marcus",
-    role: "Wellness planning",
-    image: "/images/coach-marcus.jpg",
-  },
-  { name: "Elena", role: "Meal inspiration", image: "/images/coach-elena.jpg" },
-  { name: "David", role: "Workout guidance", image: "/images/coach-david.jpg" },
-  { name: "Sophia", role: "Healthy habits", image: "/images/coach-sophia.jpg" },
-];
-
-export const questions = [
-  {
-    question: "Can I start as a beginner?",
-    answer:
-      "Yes. Start with the beginner program, choose a comfortable pace, and build your routine gradually.",
-  },
-  {
-    question: "Do I need gym equipment?",
-    answer:
-      "No. The beginner and mobility options use bodyweight or a mat. The strength program uses dumbbells.",
-  },
-  {
-    question: "Where can I find recipes?",
-    answer:
-      "Open Food & nutrition in the navigation, then choose View simple recipe on any recipe card.",
-  },
-  {
-    question: "What happens when I preview a message?",
-    answer:
-      "This version checks your fields and displays a preview. It does not send an email or save a message to a server. Sending can be connected to the team's backend.",
-  },
-];
+]

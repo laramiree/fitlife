@@ -1,81 +1,65 @@
-import { useEffect } from "react";
-import { Link, Route, Routes, useLocation } from "react-router-dom";
-import Header from "./lama/components/Header";
-import Footer from "./lama/components/Footer";
-import Home from "./lama/pages/Home";
-import About from "./lama/pages/About";
-import Contact from "./lama/pages/Contact";
-import HealthyFood from "./Healthyfood";
+import { useEffect } from 'react'
+import { BrowserRouter, Link, Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import Layout from './components/layout/Layout'
+import ScrollToTop from './components/layout/ScrollToTop'
+import { paths } from './components/layout/navigation'
+import HealthyFood from './Healthyfood'
+import Home from './lama/pages/Home'
+import About from './lama/pages/About'
+import Contact from './lama/pages/Contact'
+import './lama/styles.css'
 
-function App() {
-  const { pathname, hash } = useLocation();
-
+function PageTitle() {
+  const { pathname } = useLocation()
   useEffect(() => {
-    let title = "Page not found";
-    if (pathname === "/") title = "Home";
-    if (pathname === "/about") title = "About us";
-    if (pathname === "/contact") title = "Contact us";
-    if (pathname === "/healthy-food") title = "Healthy food";
-    document.title = `${title} | FitLife`;
-    const section = hash ? document.getElementById(hash.slice(1)) : null;
-    if (section) section.scrollIntoView({ behavior: "instant" });
-    else window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  }, [pathname, hash]);
-
-  return (
-    <div className="fitlife-site">
-      <Header />
-      <Routes>
-        <Route
-          path="/"
-          element={
-            <main id="main-content" className="lama-page">
-              <Home />
-            </main>
-          }
-        />
-        <Route
-          path="/about"
-          element={
-            <main id="main-content" className="lama-page">
-              <About />
-            </main>
-          }
-        />
-        <Route
-          path="/contact"
-          element={
-            <main id="main-content" className="lama-page">
-              <Contact />
-            </main>
-          }
-        />
-        <Route
-          path="/healthy-food"
-          element={
-            <div id="main-content">
-              <HealthyFood />
-            </div>
-          }
-        />
-        <Route
-          path="*"
-          element={
-            <main
-              id="main-content"
-              className="lama-page page-container py-24 text-center"
-            >
-              <h1>Page not found</h1>
-              <Link className="btn mt-6" to="/">
-                Back to home
-              </Link>
-            </main>
-          }
-        />
-      </Routes>
-      <Footer />
-    </div>
-  );
+    let title = 'FitLife'
+    if (pathname === paths.home) title = 'Home | FitLife'
+    if (pathname === paths.about) title = 'About Us | FitLife'
+    if (pathname === paths.contact) title = 'Contact Us | FitLife'
+    if (pathname === paths.food) title = 'Healthy Food | FitLife'
+    document.title = title
+  }, [pathname])
+  return null
 }
 
-export default App;
+function Unavailable() {
+  const { pathname } = useLocation()
+  const training = pathname === paths.fitness || pathname === paths.plans
+  const food =
+    pathname === paths.recipes ||
+    pathname === paths.planner ||
+    pathname === paths.drinks ||
+    pathname === paths.guide
+  return (
+    <div className="mx-auto max-w-7xl p-8 text-center">
+      <h1 className="text-headline-md">
+        {training || food ? 'This section is unavailable in this version of FitLife.' : 'Page not found'}
+      </h1>
+      <Link
+        className="mt-6 inline-block font-bold text-primary"
+        to={training ? '/#programs' : food ? '/#recipes' : paths.home}
+      >
+        {training ? 'Explore featured programs' : food ? 'Explore featured recipes' : 'Back to home'}
+      </Link>
+    </div>
+  )
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <ScrollToTop />
+      <PageTitle />
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path={paths.home} element={<Home />} />
+          <Route path={paths.about} element={<About />} />
+          <Route path={paths.contact} element={<Contact />} />
+          <Route path="/about" element={<Navigate to={paths.about} replace />} />
+          <Route path="*" element={<Unavailable />} />
+        </Route>
+        <Route path={paths.food} element={<HealthyFood />} />
+      </Routes>
+    </BrowserRouter>
+  )
+}
